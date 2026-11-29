@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-11-29T00:15:41.131175-03:00",
-  "ultima_coleta_concluida_em": "2026-11-29T00:15:41.131175-03:00",
+  "gerado_em": "2026-11-29T10:46:14.846015-03:00",
+  "ultima_coleta_concluida_em": "2026-11-29T10:46:14.846015-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -44,11 +44,13 @@
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
       "status": "parcial",
-      "paginas_consultadas": 10,
-      "registros_examinados": 435,
+      "paginas_consultadas": 11,
+      "registros_examinados": 432,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 8, página 1748: TimeoutError: The read operation timed out"
+        "Modalidade 8, página 1748: TimeoutError: The read operation timed out",
+        "Modalidade 6, página 968: TimeoutError: The read operation timed out",
+        "Modalidade 4, página 152: TimeoutError: The read operation timed out"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
@@ -73,7 +75,7 @@
         {
           "modalidade": 6,
           "pagina": 1,
-          "total_paginas": 968,
+          "total_paginas": 969,
           "registros": 50
         },
         {
@@ -102,15 +104,15 @@
         },
         {
           "modalidade": 6,
-          "pagina": 968,
-          "total_paginas": 968,
-          "registros": 46
+          "pagina": 969,
+          "total_paginas": 969,
+          "registros": 4
         },
         {
           "modalidade": 4,
           "pagina": 153,
           "total_paginas": 153,
-          "registros": 17
+          "registros": 22
         },
         {
           "modalidade": 7,
@@ -123,6 +125,12 @@
           "pagina": 8,
           "total_paginas": 8,
           "registros": 46
+        },
+        {
+          "modalidade": 12,
+          "pagina": 52,
+          "total_paginas": 52,
+          "registros": 34
         }
       ],
       "cobertura_completa": false
