@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-11-29T18:57:22.169273-03:00",
-  "ultima_coleta_concluida_em": "2026-11-29T18:57:22.169273-03:00",
+  "gerado_em": "2026-11-30T00:43:22.784740-03:00",
+  "ultima_coleta_concluida_em": "2026-11-30T00:43:22.784740-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -44,16 +44,15 @@
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
       "status": "parcial",
-      "paginas_consultadas": 12,
-      "registros_examinados": 488,
+      "paginas_consultadas": 6,
+      "registros_examinados": 300,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 8, página 1748: TimeoutError: The read operation timed out",
-        "Modalidade 4, página 152: TimeoutError: The read operation timed out"
+        "Modalidade 8, página 1686: TimeoutError: The read operation timed out"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
-        "Brasil, publicações de 2026-10-15 a 2026-11-29; modalidades [8, 6, 4, 7, 5, 12]."
+        "Brasil, publicações de 2026-10-16 a 2026-11-30; modalidades [8, 6, 4, 7, 5, 12]."
       ],
       "dias_publicacao": 45,
       "modalidades_planejadas": [
@@ -68,25 +67,25 @@
         {
           "modalidade": 8,
           "pagina": 1,
-          "total_paginas": 1748,
+          "total_paginas": 1686,
           "registros": 50
         },
         {
           "modalidade": 6,
           "pagina": 1,
-          "total_paginas": 969,
+          "total_paginas": 936,
           "registros": 50
         },
         {
           "modalidade": 4,
           "pagina": 1,
-          "total_paginas": 153,
+          "total_paginas": 148,
           "registros": 50
         },
         {
           "modalidade": 7,
           "pagina": 1,
-          "total_paginas": 21,
+          "total_paginas": 20,
           "registros": 50
         },
         {
@@ -98,43 +97,7 @@
         {
           "modalidade": 12,
           "pagina": 1,
-          "total_paginas": 52,
-          "registros": 50
-        },
-        {
-          "modalidade": 6,
-          "pagina": 969,
-          "total_paginas": 969,
-          "registros": 10
-        },
-        {
-          "modalidade": 4,
-          "pagina": 153,
-          "total_paginas": 153,
-          "registros": 22
-        },
-        {
-          "modalidade": 7,
-          "pagina": 21,
-          "total_paginas": 21,
-          "registros": 26
-        },
-        {
-          "modalidade": 5,
-          "pagina": 8,
-          "total_paginas": 8,
-          "registros": 46
-        },
-        {
-          "modalidade": 12,
-          "pagina": 52,
-          "total_paginas": 52,
-          "registros": 34
-        },
-        {
-          "modalidade": 6,
-          "pagina": 968,
-          "total_paginas": 969,
+          "total_paginas": 50,
           "registros": 50
         }
       ],
@@ -145,12 +108,12 @@
       "url": "https://dadosabertos.compras.gov.br/modulo-contratacoes/1_consultarContratacoes_PNCP_14133",
       "status": "parcial",
       "paginas_consultadas": 30,
-      "registros_examinados": 13255,
+      "registros_examinados": 13249,
       "candidatos": 0,
       "falhas": [],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
-        "Brasil, publicações de 2026-08-01 a 2026-11-29; modalidades [6, 5, 3, 12]."
+        "Brasil, publicações de 2026-08-02 a 2026-11-30; modalidades [6, 5, 3, 12]."
       ],
       "dias_publicacao": 120,
       "modalidades_planejadas": [
@@ -188,13 +151,13 @@
           "modalidade": 6,
           "pagina": 95,
           "total_paginas": 95,
-          "registros": 43
+          "registros": 39
         },
         {
           "modalidade": 5,
           "pagina": 74,
           "total_paginas": 74,
-          "registros": 207
+          "registros": 205
         },
         {
           "modalidade": 3,
