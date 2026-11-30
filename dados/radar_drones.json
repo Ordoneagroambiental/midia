@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-11-30T00:43:22.784740-03:00",
-  "ultima_coleta_concluida_em": "2026-11-30T00:43:22.784740-03:00",
+  "gerado_em": "2026-11-30T13:08:19.616178-03:00",
+  "ultima_coleta_concluida_em": "2026-11-30T13:08:19.616178-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -44,11 +44,14 @@
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
       "status": "parcial",
-      "paginas_consultadas": 6,
-      "registros_examinados": 300,
+      "paginas_consultadas": 2,
+      "registros_examinados": 100,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 8, página 1686: TimeoutError: The read operation timed out"
+        "Modalidade 8, página 1: TimeoutError: The read operation timed out",
+        "Modalidade 6, página 1: TimeoutError: The read operation timed out",
+        "Modalidade 5, página 1: TimeoutError: The read operation timed out",
+        "Modalidade 12, página 1: TimeoutError: The read operation timed out"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
@@ -65,39 +68,15 @@
       ],
       "consultas": [
         {
-          "modalidade": 8,
-          "pagina": 1,
-          "total_paginas": 1686,
-          "registros": 50
-        },
-        {
-          "modalidade": 6,
-          "pagina": 1,
-          "total_paginas": 936,
-          "registros": 50
-        },
-        {
           "modalidade": 4,
           "pagina": 1,
-          "total_paginas": 148,
+          "total_paginas": 149,
           "registros": 50
         },
         {
           "modalidade": 7,
           "pagina": 1,
-          "total_paginas": 20,
-          "registros": 50
-        },
-        {
-          "modalidade": 5,
-          "pagina": 1,
-          "total_paginas": 8,
-          "registros": 50
-        },
-        {
-          "modalidade": 12,
-          "pagina": 1,
-          "total_paginas": 50,
+          "total_paginas": 21,
           "registros": 50
         }
       ],
