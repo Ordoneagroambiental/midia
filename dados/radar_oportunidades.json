@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "29/11/2026 18:58 (horário de Brasília)",
+  "atualizado_em": "30/11/2026 00:42 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,15 +18,15 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 98,
+    "requisicoes": 88,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 866,
-    "pncp_respostas_validas": 20,
+    "pncp_registros_examinados": 416,
+    "pncp_respostas_validas": 10,
     "pncp_falhas": 0,
     "pncp_retentativas_429": 0,
     "compras_gov_respostas_validas": 39,
-    "compras_gov_registros_examinados": 17511,
+    "compras_gov_registros_examinados": 17505,
     "compras_gov_paginas_examinadas": 39,
     "compras_gov_paginas_planejadas": 39,
     "compras_gov_falhas": 0,
@@ -403,7 +403,7 @@
         "portfólio:Licenciamento e regularização ambiental",
         "grupo:ambiental"
       ],
-      "score": 50,
+      "score": 55,
       "prioridade": "ACOMPANHAR",
       "url": "https://pncp.gov.br/app/editais/45787678000102/2026/365",
       "numero_controle_pncp": "45787678000102-1-000365/2026",
