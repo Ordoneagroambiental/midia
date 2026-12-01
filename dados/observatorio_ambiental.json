@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-11-30T08:42:08.203945+00:00",
+  "atualizado_em": "2026-12-01T02:36:34.569079+00:00",
   "criterios": {
     "escopo": "Brasil e mundo",
     "frequencia": "a cada 6 horas",
@@ -9,8 +9,8 @@
   "status_fontes": [
     {
       "fonte": "UNEP",
-      "ok": false,
-      "erro": "403 Client Error: Forbidden for url: https://www.unep.org/news-and-stories"
+      "ok": true,
+      "itens": 0
     },
     {
       "fonte": "EPA Estados Unidos",
@@ -34,13 +34,13 @@
     },
     {
       "fonte": "MMA",
-      "ok": true,
-      "itens": 0
+      "ok": false,
+      "erro": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "fonte": "Embrapa",
-      "ok": true,
-      "itens": 0
+      "ok": false,
+      "erro": "HTTPSConnectionPool(host='www.embrapa.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeout"
     },
     {
       "fonte": "SGB",
