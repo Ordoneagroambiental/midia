@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-11-30T13:08:19.616178-03:00",
-  "ultima_coleta_concluida_em": "2026-11-30T13:08:19.616178-03:00",
+  "gerado_em": "2026-12-01T04:15:58.179740-03:00",
+  "ultima_coleta_concluida_em": "2026-12-01T04:15:58.179740-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -43,19 +43,21 @@
     {
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
-      "status": "parcial",
-      "paginas_consultadas": 2,
-      "registros_examinados": 100,
+      "status": "falha",
+      "paginas_consultadas": 0,
+      "registros_examinados": 0,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 8, página 1: TimeoutError: The read operation timed out",
-        "Modalidade 6, página 1: TimeoutError: The read operation timed out",
-        "Modalidade 5, página 1: TimeoutError: The read operation timed out",
-        "Modalidade 12, página 1: TimeoutError: The read operation timed out"
+        "Modalidade 8, página 1: HTTP 503",
+        "Modalidade 6, página 1: HTTP 503",
+        "Modalidade 4, página 1: HTTP 503",
+        "Modalidade 7, página 1: HTTP 429",
+        "Modalidade 5, página 1: HTTP 429",
+        "Modalidade 12, página 1: HTTP 429"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
-        "Brasil, publicações de 2026-10-16 a 2026-11-30; modalidades [8, 6, 4, 7, 5, 12]."
+        "Brasil, publicações de 2026-10-17 a 2026-12-01; modalidades [8, 6, 4, 7, 5, 12]."
       ],
       "dias_publicacao": 45,
       "modalidades_planejadas": [
@@ -66,20 +68,7 @@
         5,
         12
       ],
-      "consultas": [
-        {
-          "modalidade": 4,
-          "pagina": 1,
-          "total_paginas": 149,
-          "registros": 50
-        },
-        {
-          "modalidade": 7,
-          "pagina": 1,
-          "total_paginas": 21,
-          "registros": 50
-        }
-      ],
+      "consultas": [],
       "cobertura_completa": false
     },
     {
@@ -87,12 +76,12 @@
       "url": "https://dadosabertos.compras.gov.br/modulo-contratacoes/1_consultarContratacoes_PNCP_14133",
       "status": "parcial",
       "paginas_consultadas": 30,
-      "registros_examinados": 13249,
+      "registros_examinados": 13236,
       "candidatos": 0,
       "falhas": [],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
-        "Brasil, publicações de 2026-08-02 a 2026-11-30; modalidades [6, 5, 3, 12]."
+        "Brasil, publicações de 2026-08-03 a 2026-12-01; modalidades [6, 5, 3, 12]."
       ],
       "dias_publicacao": 120,
       "modalidades_planejadas": [
@@ -130,19 +119,19 @@
           "modalidade": 6,
           "pagina": 95,
           "total_paginas": 95,
-          "registros": 39
+          "registros": 30
         },
         {
           "modalidade": 5,
           "pagina": 74,
           "total_paginas": 74,
-          "registros": 205
+          "registros": 203
         },
         {
           "modalidade": 3,
           "pagina": 8,
           "total_paginas": 8,
-          "registros": 5
+          "registros": 3
         },
         {
           "modalidade": 6,
