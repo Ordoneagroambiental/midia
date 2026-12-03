@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-12-02T03:03:43.806616+00:00",
+  "atualizado_em": "2026-12-03T07:49:28.134328+00:00",
   "criterios": {
     "escopo": "Brasil e mundo",
     "frequencia": "a cada 6 horas",
@@ -19,8 +19,8 @@
     },
     {
       "fonte": "USGS",
-      "ok": true,
-      "itens": 0
+      "ok": false,
+      "erro": "504 Server Error: Gateway Time-out for url: https://www.usgs.gov/news"
     },
     {
       "fonte": "Chinese Academy of Sciences",
@@ -39,13 +39,13 @@
     },
     {
       "fonte": "Embrapa",
-      "ok": true,
-      "itens": 0
+      "ok": false,
+      "erro": "HTTPSConnectionPool(host='www.embrapa.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeout"
     },
     {
       "fonte": "SGB",
       "ok": false,
-      "erro": "HTTPSConnectionPool(host='www.sgb.gov.br', port=443): Max retries exceeded with url: /sala-de-imprensa/noticias (Caused "
+      "erro": "404 Client Error:  for url: https://www.sgb.gov.br/sala-de-imprensa/noticias"
     }
   ],
   "itens": [
