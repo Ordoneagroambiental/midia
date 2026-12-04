@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-12-04T08:01:58.737076+00:00",
+  "atualizado_em": "2026-12-04T20:59:39.802834+00:00",
   "criterios": {
     "escopo": "Brasil e mundo",
     "frequencia": "a cada 6 horas",
@@ -39,8 +39,8 @@
     },
     {
       "fonte": "Embrapa",
-      "ok": true,
-      "itens": 0
+      "ok": false,
+      "erro": "HTTPSConnectionPool(host='www.embrapa.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeout"
     },
     {
       "fonte": "SGB",
