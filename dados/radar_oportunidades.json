@@ -1,15 +1,15 @@
 {
   "versao": "6.9",
-  "atualizado_em": "06/12/2026 00:28 (horário de Brasília)",
-  "status": "coleta_contingencial",
+  "atualizado_em": "06/12/2026 10:55 (horário de Brasília)",
+  "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
   "resumo": {
-    "total": 7,
-    "brasil": 7,
+    "total": 8,
+    "brasil": 8,
     "goianesia_regiao": 0,
     "goias": 0,
-    "demandas_formais": 7,
+    "demandas_formais": 8,
     "sinais_ambientais": 0,
     "prioritarios_mce_pca_pgrs": 0,
     "oportunidades_rapidas": 0,
@@ -18,36 +18,104 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 87,
+    "requisicoes": 93,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 0,
-    "pncp_respostas_validas": 0,
-    "pncp_falhas": 2,
+    "pncp_registros_examinados": 63,
+    "pncp_respostas_validas": 3,
+    "pncp_falhas": 1,
     "pncp_retentativas_429": 0,
-    "compras_gov_respostas_validas": 36,
-    "compras_gov_registros_examinados": 16674,
-    "compras_gov_paginas_examinadas": 36,
+    "compras_gov_respostas_validas": 38,
+    "compras_gov_registros_examinados": 17674,
+    "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
-    "compras_gov_falhas": 2,
+    "compras_gov_falhas": 0,
     "compras_gov_itens": 5,
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
       "PNCP indisponível após 3 tentativas: ReadTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=12)",
-      "PNCP indisponível após 3 tentativas: ReadTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=12)",
-      "Compras.gov modalidade 6, página 24: ReadTimeout: HTTPSConnectionPool(host='dadosabertos.compras.gov.br', port=443): Read timed out. (read timeout=30)",
-      "Compras.gov modalidade 6, página 48: ReadTimeout: HTTPSConnectionPool(host='dadosabertos.compras.gov.br', port=443): Read timed out. (read timeout=30)",
+      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "BNDES Floresta Viva: ConnectionError: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/desenvolvimento-sustentavel/parcerias/floresta-viva (Caused by NewConnectionError(\"HTTPSConnection(host",
       "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
     ],
     "avisos": [
-      "PNCP: circuito temporariamente interrompido após duas falhas; acionando a contingência oficial.",
-      "PNCP publicação não repetida porque a fonte já falhou; contingência antecipada.",
-      "PNCP indisponível; coleta nacional concluída pela contingência oficial do Compras.gov."
+      "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
+      "PNCP publicacao: limite de tempo atingido; resultado parcial preservado.",
+      "Aprofundamento: ReadTimeout: HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=16)",
+      "Aprofundamento: ReadTimeout: HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=16)"
     ]
   },
   "items": [
+    {
+      "id": "07078236000190-1-000018/2026",
+      "tipo": "DEMANDA FORMAL",
+      "confirmacao": "CONFIRMADO",
+      "fonte": "PNCP",
+      "titulo": "Contratação de empresa para execução dos serviços de implantação, manutenção, monitoramento e consolidação da Restauração Ecológica da futura Área de Preservação Permanente (APP) do reservatório da barragem do Ribeirão Piraí, com atendimento às obrigações ambientais aplicáveis, elaboração de relatórios técnicos e atual",
+      "municipio": "Salto",
+      "uf": "SP",
+      "regiao_prioridade": "Brasil",
+      "organizacao": "CONSORCIO INTERMUNICIPAL DO RIBEIRAO PIRAI",
+      "data_publicacao": "2026-10-22T11:51:33",
+      "prazo": "2026-12-07T07:00:00",
+      "valor_estimado": 5639929.21,
+      "modalidade": "Concorrência - Eletrônica",
+      "servicos_ordone": [
+        "Avaliação técnica inicial"
+      ],
+      "tipo_aderencia": "PARCERIA_NECESSARIA",
+      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
+      "relacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "status_leitura_edital": "ANALISADO",
+      "documentos_analisados": [
+        "_Edital_022026",
+        "1_Anexo_I_A__Termo_de_referencia",
+        "2_Anexo_I_B__Memorial_de_Calculo"
+      ],
+      "requisitos_minimos": [
+        "Registro profissional",
+        "ART / responsabilidade técnica",
+        "Atestado de capacidade técnica",
+        "CAT / acervo técnico",
+        "Equipe técnica mínima",
+        "Visita técnica",
+        "Qualificação econômico-financeira",
+        "Subcontratação"
+      ],
+      "analise_elegibilidade": "VERIFICAR DOCUMENTOS",
+      "pendencias_identificadas": [
+        "Confirmar atestado compatível com o objeto",
+        "Confirmar CAT/acervo técnico",
+        "Validar índices e documentos financeiros"
+      ],
+      "palavras_encontradas": [
+        "app",
+        "reservatório",
+        "portfólio:Recuperação ambiental / PRAD",
+        "grupo:ambiental",
+        "grupo:solo_agua",
+        "grupo:irrigacao"
+      ],
+      "score": 87,
+      "prioridade": "ALTA",
+      "url": "https://pncp.gov.br/app/editais/07078236000190/2026/18",
+      "numero_controle_pncp": "07078236000190-1-000018/2026",
+      "escopo_coleta": "Brasil",
+      "fase_pncp": "proposta",
+      "documentos_prioritarios": [],
+      "aderencia_maxima": false,
+      "classe_aderencia": "C",
+      "classificacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "oportunidade_rapida": false,
+      "parceria_necessaria": [
+        "Biologia / fauna"
+      ],
+      "siglas_ambiguas": [],
+      "dias_restantes": 0,
+      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
+      "proxima_acao": "Abrir o edital/aviso oficial, validar escopo, habilitação, prazo, local de execução e viabilidade de proposta."
+    },
     {
       "id": "00509018000113-1-002568/2026",
       "tipo": "DEMANDA FORMAL",
@@ -203,7 +271,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 10,
+      "dias_restantes": 9,
       "prazo_interno_decisao": "Decidir em até 24 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -253,7 +321,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 12,
+      "dias_restantes": 11,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -305,7 +373,7 @@
         "Engenharia de infraestrutura / obras"
       ],
       "siglas_ambiguas": [],
-      "dias_restantes": 16,
+      "dias_restantes": 15,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -354,7 +422,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 9,
+      "dias_restantes": 8,
       "prazo_interno_decisao": "Decidir em até 24 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -402,7 +470,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 1,
+      "dias_restantes": 0,
       "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     }
