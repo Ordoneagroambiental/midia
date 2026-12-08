@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-12-08T02:30:51.355453+00:00",
+  "atualizado_em": "2026-12-08T23:44:41.869048+00:00",
   "regra": "Somente fonte oficial; abertura só é anunciada com edital e prazo vigentes.",
   "itens": [
     {
@@ -40,8 +40,8 @@
       "fonte": "Semad Goiás",
       "url": "https://goias.gov.br/meioambiente/psa-comunidades-tradicionais/",
       "verificado_em": "2026-12-08",
-      "fonte_disponivel": true,
-      "http_status": 200
+      "fonte_disponivel": false,
+      "http_status": 503
     },
     {
       "id": "portal-ambiental-semad",
