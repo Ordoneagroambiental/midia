@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "08/12/2026 15:58 (horário de Brasília)",
+  "atualizado_em": "09/12/2026 02:00 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,25 +18,24 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 94,
+    "requisicoes": 93,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 61,
-    "pncp_respostas_validas": 2,
-    "pncp_falhas": 2,
+    "pncp_registros_examinados": 212,
+    "pncp_respostas_validas": 6,
+    "pncp_falhas": 0,
     "pncp_retentativas_429": 0,
-    "compras_gov_respostas_validas": 39,
-    "compras_gov_registros_examinados": 18063,
-    "compras_gov_paginas_examinadas": 39,
-    "compras_gov_paginas_planejadas": 39,
+    "compras_gov_respostas_validas": 38,
+    "compras_gov_registros_examinados": 17950,
+    "compras_gov_paginas_examinadas": 38,
+    "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
     "compras_gov_itens": 4,
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP indisponível após 3 tentativas: ReadTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=12)",
-      "PNCP indisponível após 3 tentativas: ReadTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=12)",
-      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "SEMAD Goiás — Licitações: HTTPError: 503 Server Error: Service Unavailable for url: https://goias.gov.br/meioambiente/licitacoes-e-contratos/"
     ],
     "avisos": [
       "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
