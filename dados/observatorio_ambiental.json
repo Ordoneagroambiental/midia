@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-12-10T23:06:29.088130+00:00",
+  "atualizado_em": "2026-12-11T15:23:38.659262+00:00",
   "criterios": {
     "escopo": "Brasil e mundo",
     "frequencia": "a cada 6 horas",
@@ -19,8 +19,8 @@
     },
     {
       "fonte": "USGS",
-      "ok": true,
-      "itens": 0
+      "ok": false,
+      "erro": "504 Server Error: Gateway Time-out for url: https://www.usgs.gov/news"
     },
     {
       "fonte": "Chinese Academy of Sciences",
