@@ -1,15 +1,15 @@
 {
   "versao": "6.9",
-  "atualizado_em": "10/12/2026 07:41 (horário de Brasília)",
+  "atualizado_em": "11/12/2026 03:07 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
   "resumo": {
-    "total": 6,
-    "brasil": 6,
+    "total": 7,
+    "brasil": 7,
     "goianesia_regiao": 0,
     "goias": 0,
-    "demandas_formais": 6,
+    "demandas_formais": 7,
     "sinais_ambientais": 0,
     "prioritarios_mce_pca_pgrs": 0,
     "oportunidades_rapidas": 0,
@@ -18,25 +18,22 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 94,
+    "requisicoes": 113,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 50,
-    "pncp_respostas_validas": 1,
-    "pncp_falhas": 3,
+    "pncp_registros_examinados": 1011,
+    "pncp_respostas_validas": 23,
+    "pncp_falhas": 0,
     "pncp_retentativas_429": 0,
-    "compras_gov_respostas_validas": 39,
-    "compras_gov_registros_examinados": 17807,
-    "compras_gov_paginas_examinadas": 39,
-    "compras_gov_paginas_planejadas": 39,
+    "compras_gov_respostas_validas": 38,
+    "compras_gov_registros_examinados": 17667,
+    "compras_gov_paginas_examinadas": 38,
+    "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
     "compras_gov_itens": 5,
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP indisponível após 3 tentativas: ReadTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=12)",
-      "PNCP indisponível após 3 tentativas: ReadTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=12)",
-      "PNCP indisponível após 3 tentativas: ReadTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=12)",
       "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     ],
     "avisos": [
@@ -147,9 +144,79 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 6,
-      "prazo_interno_decisao": "Decidir em até 24 horas",
+      "dias_restantes": 5,
+      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
+    },
+    {
+      "id": "83102343000194-1-000271/2026",
+      "tipo": "DEMANDA FORMAL",
+      "confirmacao": "CONFIRMADO",
+      "fonte": "PNCP",
+      "titulo": "EXECUÇÃO DA OBRA COMUM PARA A IMPLANTAÇÃO DA BACIA DE AMORTECIMENTO DO CANAL DA BACIA LIMEIRA COM A OBTENÇÃO DO LICENCIAMENTO AMBIENTAL",
+      "municipio": "Brusque",
+      "uf": "SC",
+      "regiao_prioridade": "Brasil",
+      "organizacao": "MUNICIPIO DE BRUSQUE",
+      "data_publicacao": "2026-10-20T08:27:35",
+      "prazo": "2026-12-11T08:30:00",
+      "valor_estimado": 7793171.02,
+      "modalidade": "Concorrência - Eletrônica",
+      "servicos_ordone": [
+        "Recuperação ambiental / PRAD",
+        "Hidrossemeadura e bioengenharia vegetal",
+        "Inventário, vegetação e compensação florestal",
+        "Licenciamento e regularização ambiental"
+      ],
+      "tipo_aderencia": "PARCERIA_NECESSARIA",
+      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
+      "relacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "status_leitura_edital": "ANALISADO",
+      "documentos_analisados": [
+        "CE0252026LPN0022026BACIADALIMEIRA31.pdf",
+        "Art_steffi_cargo_e_funcao.pdf",
+        "ETP.pdf"
+      ],
+      "requisitos_minimos": [
+        "Registro profissional",
+        "ART / responsabilidade técnica",
+        "Equipe técnica mínima",
+        "Visita técnica",
+        "Qualificação econômico-financeira",
+        "Garantia",
+        "Subcontratação",
+        "ME/EPP"
+      ],
+      "analise_elegibilidade": "VERIFICAR DOCUMENTOS",
+      "pendencias_identificadas": [
+        "Validar índices e documentos financeiros"
+      ],
+      "palavras_encontradas": [
+        "licenciamento ambiental",
+        "portfólio:Licenciamento e regularização ambiental",
+        "grupo:ambiental"
+      ],
+      "score": 65,
+      "prioridade": "MÉDIA",
+      "url": "https://pncp.gov.br/app/editais/83102343000194/2026/271",
+      "numero_controle_pncp": "83102343000194-1-000271/2026",
+      "escopo_coleta": "Brasil",
+      "fase_pncp": "proposta",
+      "documentos_prioritarios": [],
+      "aderencia_maxima": false,
+      "classe_aderencia": "C",
+      "classificacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "oportunidade_rapida": false,
+      "parceria_necessaria": [
+        "PGRCC / engenharia civil",
+        "Engenharia de infraestrutura / obras"
+      ],
+      "siglas_ambiguas": [
+        "plano de contratacoes anual"
+      ],
+      "dias_restantes": 0,
+      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
+      "proxima_acao": "Abrir o edital/aviso oficial, validar escopo, habilitação, prazo, local de execução e viabilidade de proposta."
     },
     {
       "id": "04892707002235-1-000064/2026",
@@ -199,7 +266,7 @@
         "Engenharia de infraestrutura / obras"
       ],
       "siglas_ambiguas": [],
-      "dias_restantes": 12,
+      "dias_restantes": 11,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -249,7 +316,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 8,
+      "dias_restantes": 7,
       "prazo_interno_decisao": "Decidir em até 24 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -298,7 +365,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 5,
+      "dias_restantes": 4,
       "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -347,7 +414,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 19,
+      "dias_restantes": 18,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     }
