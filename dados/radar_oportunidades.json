@@ -1,15 +1,15 @@
 {
   "versao": "6.9",
-  "atualizado_em": "11/12/2026 03:07 (horário de Brasília)",
+  "atualizado_em": "11/12/2026 20:53 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
   "resumo": {
-    "total": 7,
-    "brasil": 7,
+    "total": 8,
+    "brasil": 8,
     "goianesia_regiao": 0,
     "goias": 0,
-    "demandas_formais": 7,
+    "demandas_formais": 8,
     "sinais_ambientais": 0,
     "prioritarios_mce_pca_pgrs": 0,
     "oportunidades_rapidas": 0,
@@ -18,15 +18,15 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 113,
-    "pncp_proposta": 0,
+    "requisicoes": 122,
+    "pncp_proposta": 1,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 1011,
-    "pncp_respostas_validas": 23,
-    "pncp_falhas": 0,
-    "pncp_retentativas_429": 0,
+    "pncp_registros_examinados": 613,
+    "pncp_respostas_validas": 22,
+    "pncp_falhas": 4,
+    "pncp_retentativas_429": 11,
     "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 17667,
+    "compras_gov_registros_examinados": 17584,
     "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
@@ -34,10 +34,18 @@
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "BNDES Floresta Viva: ConnectionError: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/desenvolvimento-sustentavel/parcerias/floresta-viva (Caused by NewConnectionError(\"HTTPSConnection(host",
+      "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
     ],
     "avisos": [
-      "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
     ]
   },
@@ -146,77 +154,60 @@
       "siglas_ambiguas": [],
       "dias_restantes": 5,
       "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
-      "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
+      "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem.",
+      "origem_historica": true
     },
     {
-      "id": "83102343000194-1-000271/2026",
+      "id": "04696490000163-1-000189/2026",
       "tipo": "DEMANDA FORMAL",
-      "confirmacao": "CONFIRMADO",
-      "fonte": "PNCP",
-      "titulo": "EXECUÇÃO DA OBRA COMUM PARA A IMPLANTAÇÃO DA BACIA DE AMORTECIMENTO DO CANAL DA BACIA LIMEIRA COM A OBTENÇÃO DO LICENCIAMENTO AMBIENTAL",
-      "municipio": "Brusque",
-      "uf": "SC",
+      "confirmacao": "PRÉ-SELECIONADO",
+      "fonte": "Compras.gov — Dados Abertos",
+      "titulo": "Construção de poço tubular semiartesiano, com profundidade estimada de 80 (oitenta) metros, incluindo a elaboração dos estudos técnicos, projetos e documentos necessários à regularização ambiental e de recursos hídricos, obtenção das licenças e autorizações exigíveis, bem como a execução dos serviços de perfuração, instalação e operacionalização do sistema de captação de água subterrânea, no Quartel do 3º Subgrupamento de Bombeiros Militar do 3º Grupamento de Bombeiros Militar – 3º SGBM/3º GBM, localizado no município de Colorado do Oeste/RO.",
+      "municipio": "PORTO VELHO",
+      "uf": "RO",
       "regiao_prioridade": "Brasil",
-      "organizacao": "MUNICIPIO DE BRUSQUE",
-      "data_publicacao": "2026-10-20T08:27:35",
-      "prazo": "2026-12-11T08:30:00",
-      "valor_estimado": 7793171.02,
+      "organizacao": "SUP. EST. DE LICITACAO",
+      "data_publicacao": "2026-12-10T09:55:56",
+      "prazo": "2027-01-25T09:59:00",
+      "valor_estimado": 154684.91,
       "modalidade": "Concorrência - Eletrônica",
+      "situacao_compra": "Divulgada no PNCP",
       "servicos_ordone": [
-        "Recuperação ambiental / PRAD",
-        "Hidrossemeadura e bioengenharia vegetal",
-        "Inventário, vegetação e compensação florestal",
         "Licenciamento e regularização ambiental"
       ],
-      "tipo_aderencia": "PARCERIA_NECESSARIA",
+      "tipo_aderencia": "ADERENTE_DIRETO",
       "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
-      "relacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
-      "status_leitura_edital": "ANALISADO",
-      "documentos_analisados": [
-        "CE0252026LPN0022026BACIADALIMEIRA31.pdf",
-        "Art_steffi_cargo_e_funcao.pdf",
-        "ETP.pdf"
-      ],
-      "requisitos_minimos": [
-        "Registro profissional",
-        "ART / responsabilidade técnica",
-        "Equipe técnica mínima",
-        "Visita técnica",
-        "Qualificação econômico-financeira",
-        "Garantia",
-        "Subcontratação",
-        "ME/EPP"
-      ],
-      "analise_elegibilidade": "VERIFICAR DOCUMENTOS",
+      "relacao_comercial": "EXECUÇÃO DIRETA ADERENTE AO PORTFÓLIO",
+      "status_leitura_edital": "LEITURA INCOMPLETA",
+      "documentos_analisados": [],
+      "requisitos_minimos": [],
+      "analise_elegibilidade": "LEITURA INCOMPLETA",
       "pendencias_identificadas": [
-        "Validar índices e documentos financeiros"
+        "Abrir edital e anexos oficiais antes de decidir pela participação"
       ],
       "palavras_encontradas": [
-        "licenciamento ambiental",
+        "regularização ambiental",
+        "recursos hídricos",
         "portfólio:Licenciamento e regularização ambiental",
-        "grupo:ambiental"
+        "grupo:ambiental",
+        "grupo:solo_agua"
       ],
-      "score": 65,
+      "score": 76,
       "prioridade": "MÉDIA",
-      "url": "https://pncp.gov.br/app/editais/83102343000194/2026/271",
-      "numero_controle_pncp": "83102343000194-1-000271/2026",
+      "url": "https://pncp.gov.br/app/editais/04696490000163/2026/189",
+      "numero_controle_pncp": "04696490000163-1-000189/2026",
       "escopo_coleta": "Brasil",
-      "fase_pncp": "proposta",
+      "fase_pncp": "contingencia_compras_gov",
       "documentos_prioritarios": [],
       "aderencia_maxima": false,
-      "classe_aderencia": "C",
-      "classificacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "classe_aderencia": "A",
+      "classificacao_comercial": "EXECUÇÃO DIRETA ADERENTE AO PORTFÓLIO",
       "oportunidade_rapida": false,
-      "parceria_necessaria": [
-        "PGRCC / engenharia civil",
-        "Engenharia de infraestrutura / obras"
-      ],
-      "siglas_ambiguas": [
-        "plano de contratacoes anual"
-      ],
-      "dias_restantes": 0,
-      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
-      "proxima_acao": "Abrir o edital/aviso oficial, validar escopo, habilitação, prazo, local de execução e viabilidade de proposta."
+      "parceria_necessaria": [],
+      "siglas_ambiguas": [],
+      "dias_restantes": 44,
+      "prazo_interno_decisao": "Decidir em até 48 horas",
+      "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
     {
       "id": "04892707002235-1-000064/2026",
@@ -266,8 +257,8 @@
         "Engenharia de infraestrutura / obras"
       ],
       "siglas_ambiguas": [],
-      "dias_restantes": 11,
-      "prazo_interno_decisao": "Decidir em até 48 horas",
+      "dias_restantes": 10,
+      "prazo_interno_decisao": "Decidir em até 24 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
     {
@@ -316,9 +307,72 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 7,
+      "dias_restantes": 6,
       "prazo_interno_decisao": "Decidir em até 24 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
+    },
+    {
+      "id": "01601856000185-1-000304/2026",
+      "tipo": "DEMANDA FORMAL",
+      "confirmacao": "CONFIRMADO",
+      "fonte": "PNCP",
+      "titulo": "Contratacao de empresa especializada para a prestacao de servicos tecnicos nas areas de mineracao e meio ambiente visando a responsabilidade tecnica ao acompanhamento da atividade de lavra e ao monitoramento ambiental da area de extracao de cascalho do Municipio de Novo Cabrais RS localizada na comunidade de Potreirinh",
+      "municipio": "Novo Cabrais",
+      "uf": "RS",
+      "regiao_prioridade": "Brasil",
+      "organizacao": "MUNICIPIO DE NOVO CABRAIS",
+      "data_publicacao": "2026-12-08T16:03:22",
+      "prazo": "2026-12-11T23:59:00",
+      "valor_estimado": 25200.0,
+      "modalidade": "Dispensa",
+      "servicos_ordone": [
+        "Avaliação técnica inicial"
+      ],
+      "tipo_aderencia": "PARCERIA_NECESSARIA",
+      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
+      "relacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "status_leitura_edital": "ANALISADO",
+      "documentos_analisados": [
+        "AVISO DE CONTRATACAO DISPENSA",
+        "DISPENSA 217.2026 ANEXO I TR",
+        "DISPENSA 217.2026 ANEXO II ETP"
+      ],
+      "requisitos_minimos": [
+        "Registro profissional",
+        "ART / responsabilidade técnica",
+        "Equipe técnica mínima",
+        "Qualificação econômico-financeira"
+      ],
+      "analise_elegibilidade": "VERIFICAR DOCUMENTOS",
+      "pendencias_identificadas": [
+        "Validar índices e documentos financeiros"
+      ],
+      "palavras_encontradas": [
+        "monitoramento ambiental",
+        "portfólio:Gestão, supervisão e monitoramento ambiental",
+        "grupo:ambiental"
+      ],
+      "score": 65,
+      "prioridade": "MÉDIA",
+      "url": "https://pncp.gov.br/app/editais/01601856000185/2026/304",
+      "numero_controle_pncp": "01601856000185-1-000304/2026",
+      "escopo_coleta": "Brasil",
+      "fase_pncp": "proposta",
+      "documentos_prioritarios": [],
+      "aderencia_maxima": false,
+      "classe_aderencia": "C",
+      "classificacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "oportunidade_rapida": false,
+      "parceria_necessaria": [
+        "Biologia / fauna",
+        "Geologia"
+      ],
+      "siglas_ambiguas": [
+        "plano de contratacoes anual"
+      ],
+      "dias_restantes": 0,
+      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
+      "proxima_acao": "Abrir o edital/aviso oficial, validar escopo, habilitação, prazo, local de execução e viabilidade de proposta."
     },
     {
       "id": "45787678000102-1-000365/2026",
@@ -365,7 +419,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 4,
+      "dias_restantes": 3,
       "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -414,7 +468,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 18,
+      "dias_restantes": 17,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     }
