@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-15T04:56:01.950964-03:00",
-  "ultima_coleta_concluida_em": "2026-12-15T04:56:01.950964-03:00",
+  "gerado_em": "2026-12-16T00:57:27.594636-03:00",
+  "ultima_coleta_concluida_em": "2026-12-16T00:57:27.594636-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -43,21 +43,18 @@
     {
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
-      "status": "falha",
-      "paginas_consultadas": 0,
-      "registros_examinados": 0,
+      "status": "parcial",
+      "paginas_consultadas": 17,
+      "registros_examinados": 639,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 8, página 1: HTTP 503",
-        "Modalidade 6, página 1: HTTP 503",
-        "Modalidade 4, página 1: HTTP 503",
-        "Modalidade 7, página 1: HTTP 429",
-        "Modalidade 5, página 1: HTTP 429",
-        "Modalidade 12, página 1: HTTP 429"
+        "Modalidade 12, página 57: limite de tempo",
+        "Modalidade 8, página 1779: limite de tempo",
+        "Modalidade 6, página 933: limite de tempo"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
-        "Brasil, publicações de 2026-10-31 a 2026-12-15; modalidades [8, 6, 4, 7, 5, 12]."
+        "Brasil, publicações de 2026-11-01 a 2026-12-16; modalidades [8, 6, 4, 7, 5, 12]."
       ],
       "dias_publicacao": 45,
       "modalidades_planejadas": [
@@ -68,7 +65,110 @@
         5,
         12
       ],
-      "consultas": [],
+      "consultas": [
+        {
+          "modalidade": 8,
+          "pagina": 1,
+          "total_paginas": 1781,
+          "registros": 50
+        },
+        {
+          "modalidade": 6,
+          "pagina": 1,
+          "total_paginas": 935,
+          "registros": 50
+        },
+        {
+          "modalidade": 4,
+          "pagina": 1,
+          "total_paginas": 147,
+          "registros": 50
+        },
+        {
+          "modalidade": 7,
+          "pagina": 1,
+          "total_paginas": 23,
+          "registros": 50
+        },
+        {
+          "modalidade": 5,
+          "pagina": 1,
+          "total_paginas": 9,
+          "registros": 50
+        },
+        {
+          "modalidade": 12,
+          "pagina": 1,
+          "total_paginas": 58,
+          "registros": 50
+        },
+        {
+          "modalidade": 8,
+          "pagina": 1781,
+          "total_paginas": 1781,
+          "registros": 16
+        },
+        {
+          "modalidade": 6,
+          "pagina": 935,
+          "total_paginas": 935,
+          "registros": 16
+        },
+        {
+          "modalidade": 4,
+          "pagina": 147,
+          "total_paginas": 147,
+          "registros": 25
+        },
+        {
+          "modalidade": 7,
+          "pagina": 23,
+          "total_paginas": 23,
+          "registros": 2
+        },
+        {
+          "modalidade": 5,
+          "pagina": 9,
+          "total_paginas": 9,
+          "registros": 23
+        },
+        {
+          "modalidade": 12,
+          "pagina": 58,
+          "total_paginas": 58,
+          "registros": 7
+        },
+        {
+          "modalidade": 8,
+          "pagina": 1780,
+          "total_paginas": 1781,
+          "registros": 50
+        },
+        {
+          "modalidade": 6,
+          "pagina": 934,
+          "total_paginas": 935,
+          "registros": 50
+        },
+        {
+          "modalidade": 4,
+          "pagina": 146,
+          "total_paginas": 147,
+          "registros": 50
+        },
+        {
+          "modalidade": 7,
+          "pagina": 22,
+          "total_paginas": 23,
+          "registros": 50
+        },
+        {
+          "modalidade": 5,
+          "pagina": 8,
+          "total_paginas": 9,
+          "registros": 50
+        }
+      ],
       "cobertura_completa": false
     },
     {
@@ -76,12 +176,12 @@
       "url": "https://dadosabertos.compras.gov.br/modulo-contratacoes/1_consultarContratacoes_PNCP_14133",
       "status": "parcial",
       "paginas_consultadas": 30,
-      "registros_examinados": 14279,
+      "registros_examinados": 14078,
       "candidatos": 0,
       "falhas": [],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
-        "Brasil, publicações de 2026-08-17 a 2026-12-15; modalidades [6, 5, 3, 12]."
+        "Brasil, publicações de 2026-08-18 a 2026-12-16; modalidades [6, 5, 3, 12]."
       ],
       "dias_publicacao": 120,
       "modalidades_planejadas": [
@@ -119,19 +219,19 @@
           "modalidade": 6,
           "pagina": 94,
           "total_paginas": 94,
-          "registros": 422
+          "registros": 336
         },
         {
           "modalidade": 5,
           "pagina": 72,
           "total_paginas": 72,
-          "registros": 398
+          "registros": 305
         },
         {
           "modalidade": 3,
           "pagina": 7,
           "total_paginas": 7,
-          "registros": 459
+          "registros": 437
         },
         {
           "modalidade": 6,
