@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-12-17T06:30:50.719619+00:00",
+  "atualizado_em": "2026-12-17T18:01:16.254795+00:00",
   "regra": "Somente fonte oficial; abertura só é anunciada com edital e prazo vigentes.",
   "itens": [
     {
@@ -60,7 +60,7 @@
       "fonte": "Semad Goiás",
       "url": "https://portal.meioambiente.go.gov.br/",
       "verificado_em": "2026-12-17",
-      "fonte_disponivel": true,
+      "fonte_disponivel": false,
       "http_status": 200
     }
   ]
