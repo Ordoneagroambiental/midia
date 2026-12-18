@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "17/12/2026 22:43 (horário de Brasília)",
+  "atualizado_em": "18/12/2026 05:39 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,15 +18,15 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 118,
+    "requisicoes": 124,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 1161,
-    "pncp_respostas_validas": 29,
-    "pncp_falhas": 1,
-    "pncp_retentativas_429": 4,
+    "pncp_registros_examinados": 882,
+    "pncp_respostas_validas": 22,
+    "pncp_falhas": 4,
+    "pncp_retentativas_429": 11,
     "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 17647,
+    "compras_gov_registros_examinados": 17952,
     "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
@@ -35,13 +35,16 @@
     "paginas_aprofundadas": 30,
     "erros": [
       "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "Prefeitura de Goianésia: ConnectTimeout: HTTPSConnectionPool(host='goianesia.go.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='goianesia.go.gov.br', port=443) at 0x7f9091d1b7d0>, 'Connection",
-      "Editais de Goianésia: ConnectTimeout: HTTPSConnectionPool(host='goianesia.go.gov.br', port=443): Max retries exceeded with url: /editais-e-publicacoes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goianesia.go.gov.br', port=443) at 0x7f9091d"
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429"
     ],
     "avisos": [
       "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
     ]
   },
@@ -57,8 +60,8 @@
       "regiao_prioridade": "Goiás",
       "organizacao": "COMPANHIA DE DESENVOLVIMENTO ECONOMICO DE GOIAS-CODEGO",
       "data_publicacao": "2026-12-15T16:05:16",
-      "prazo": "2027-01-05T17:00:00",
-      "valor_estimado": null,
+      "prazo": "2027-01-08T10:00:00",
+      "valor_estimado": 269922.47,
       "modalidade": "Pregão - Eletrônico",
       "situacao_compra": "Divulgada no PNCP",
       "servicos_ordone": [
@@ -97,7 +100,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 18,
+      "dias_restantes": 21,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
