@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-12-17T22:15:04.095754+00:00",
+  "atualizado_em": "2026-12-18T05:38:15.782450+00:00",
   "criterios": {
     "escopo": "Brasil e mundo",
     "frequencia": "a cada 6 horas",
@@ -19,8 +19,8 @@
     },
     {
       "fonte": "USGS",
-      "ok": true,
-      "itens": 0
+      "ok": false,
+      "erro": "HTTPSConnectionPool(host='www.usgs.gov', port=443): Read timed out. (read timeout=25)"
     },
     {
       "fonte": "Chinese Academy of Sciences",
@@ -39,8 +39,8 @@
     },
     {
       "fonte": "Embrapa",
-      "ok": true,
-      "itens": 1
+      "ok": false,
+      "erro": "HTTPSConnectionPool(host='www.embrapa.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeout"
     },
     {
       "fonte": "SGB",
@@ -118,20 +118,6 @@
       "tipo": "Atualidade",
       "id": "3563b295718c",
       "pontuacao": 85
-    },
-    {
-      "id": "86efdb0dd293",
-      "titulo": "Adubação com nitrogênio acelera recuperação do milho após perda de folhas no Sistema Antecipe",
-      "resumo": "Conteúdo técnico identificado pela curadoria automática. Abra a fonte oficial para verificar método, escala e resultados.",
-      "aplicacao": "Avaliar a transferência da técnica para condições brasileiras antes de qualquer recomendação.",
-      "pais": "Brasil",
-      "categoria": "Mineração",
-      "fonte": "Embrapa",
-      "tipo_fonte": "Empresa pública de pesquisa",
-      "data": "",
-      "url": "https://www.embrapa.br/busca-de-noticias/-/noticia/151292342/adubacao-com-nitrogenio-acelera-recuperacao-do-milho-apos-perda-de-folhas-no-sistema-antecipe",
-      "tipo": "Atualidade",
-      "pontuacao": 52
     }
   ]
 }
