@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "18/12/2026 13:30 (horário de Brasília)",
+  "atualizado_em": "18/12/2026 17:47 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,13 +18,13 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 116,
+    "requisicoes": 120,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 741,
-    "pncp_respostas_validas": 21,
-    "pncp_falhas": 4,
-    "pncp_retentativas_429": 11,
+    "pncp_registros_examinados": 510,
+    "pncp_respostas_validas": 19,
+    "pncp_falhas": 5,
+    "pncp_retentativas_429": 13,
     "compras_gov_respostas_validas": 38,
     "compras_gov_registros_examinados": 17952,
     "compras_gov_paginas_examinadas": 38,
@@ -38,13 +38,10 @@
       "PNCP indisponível após 3 tentativas: HTTP 429",
       "PNCP indisponível após 3 tentativas: HTTP 429",
       "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "Prefeitura de Goianésia: ConnectTimeout: HTTPSConnectionPool(host='goianesia.go.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='goianesia.go.gov.br', port=443) at 0x7fea1f6afc50>, 'Connection",
-      "Editais de Goianésia: ConnectTimeout: HTTPSConnectionPool(host='goianesia.go.gov.br', port=443): Max retries exceeded with url: /editais-e-publicacoes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goianesia.go.gov.br', port=443) at 0x7fea1f6",
-      "SEMAD Goiás: HTTPError: 403 Client Error: Forbidden for url: https://goias.gov.br/meioambiente/",
-      "SEMAD Goiás — Licitações: HTTPError: 403 Client Error: Forbidden for url: https://goias.gov.br/meioambiente/licitacoes-e-contratos/"
+      "PNCP indisponível após 3 tentativas: HTTP 429"
     ],
     "avisos": [
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
@@ -307,7 +304,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 56,
+      "dias_restantes": 55,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     }
