@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-19T09:44:21.117178-03:00",
-  "ultima_coleta_concluida_em": "2026-12-19T09:44:21.117178-03:00",
+  "gerado_em": "2026-12-19T15:48:29.783519-03:00",
+  "ultima_coleta_concluida_em": "2026-12-19T15:48:29.783519-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -48,12 +48,12 @@
       "registros_examinados": 0,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 8, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 6, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 4, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 7, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 5, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 12, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g"
+        "Modalidade 8, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 6, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 4, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 7, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 5, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 12, página 1: URLError: <urlopen error timed out>"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
