@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "19/12/2026 11:33 (horário de Brasília)",
+  "atualizado_em": "19/12/2026 15:44 (horário de Brasília)",
   "status": "coleta_contingencial",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,7 +18,7 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 72,
+    "requisicoes": 88,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
     "pncp_registros_examinados": 0,
@@ -32,23 +32,11 @@
     "compras_gov_falhas": 0,
     "compras_gov_itens": 5,
     "html_sinais": 0,
-    "paginas_aprofundadas": 26,
+    "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP indisponível após 3 tentativas: ConnectTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261219&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (",
-      "PNCP indisponível após 3 tentativas: ConnectTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261220&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (",
-      "PNCP: ConnectTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /app/editais (Caused by ConnectTimeoutError(<HTTPSConnection(host='pncp.gov.br', port=443) at 0x7f98fe961790>, 'Connection to pncp.gov.br timed ou",
-      "MMA: ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mma/pt-br/assuntos (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] ",
-      "Ibama: ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /ibama/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection:",
-      "ICMBio: ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /icmbio/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connectio",
-      "Prefeitura de Goianésia: ConnectTimeout: HTTPSConnectionPool(host='goianesia.go.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='goianesia.go.gov.br', port=443) at 0x7f98fe7fad80>, 'Connection",
-      "Editais de Goianésia: ConnectTimeout: HTTPSConnectionPool(host='goianesia.go.gov.br', port=443): Max retries exceeded with url: /editais-e-publicacoes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goianesia.go.gov.br', port=443) at 0x7f98fe7",
-      "SEMAD Goiás: ConnectTimeout: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /meioambiente/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f98fe7f96a0>, 'Connection to goias.gov",
-      "SEMAD Goiás — Licitações: ConnectTimeout: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /meioambiente/licitacoes-e-contratos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f9",
-      "Ibama — Licitações: ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /ibama/pt-br/acesso-a-informacao/licitacoes-e-contratos (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443):",
-      "ICMBio — Licitações: ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /icmbio/pt-br/acesso-a-informacao/licitacoes-e-contratos (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443",
-      "DNIT — Licitações: ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /dnit/pt-br/assuntos/licitacoes (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a ne",
-      "Serviço Florestal Brasileiro — Licitações: ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /florestal/pt-br/acesso-a-informacao/licitacoes-e-contratos (Caused by NewConnectionError(\"HTTPSConnection(ho",
-      "ANA — Licitações: ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /ana/pt-br/acesso-a-informacao/licitacoes/licitacoes-2/licitacoes (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', po"
+      "PNCP indisponível após 3 tentativas: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261219&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (Caused",
+      "PNCP indisponível após 3 tentativas: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261220&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (Caused",
+      "PNCP: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /app/editais (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate"
     ],
     "avisos": [
       "PNCP: circuito temporariamente interrompido após duas falhas; acionando a contingência oficial.",
@@ -311,7 +299,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 55,
+      "dias_restantes": 54,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     }
