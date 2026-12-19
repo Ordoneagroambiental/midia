@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-19T02:44:00.787419-03:00",
-  "ultima_coleta_concluida_em": "2026-12-19T02:44:00.787419-03:00",
+  "gerado_em": "2026-12-19T09:44:21.117178-03:00",
+  "ultima_coleta_concluida_em": "2026-12-19T09:44:21.117178-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -43,11 +43,18 @@
     {
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
-      "status": "parcial",
-      "paginas_consultadas": 21,
-      "registros_examinados": 883,
+      "status": "falha",
+      "paginas_consultadas": 0,
+      "registros_examinados": 0,
       "candidatos": 0,
-      "falhas": [],
+      "falhas": [
+        "Modalidade 8, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
+        "Modalidade 6, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
+        "Modalidade 4, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
+        "Modalidade 7, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
+        "Modalidade 5, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
+        "Modalidade 12, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g"
+      ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
         "Brasil, publicações de 2026-11-04 a 2026-12-19; modalidades [8, 6, 4, 7, 5, 12]."
@@ -61,134 +68,7 @@
         5,
         12
       ],
-      "consultas": [
-        {
-          "modalidade": 8,
-          "pagina": 1,
-          "total_paginas": 1868,
-          "registros": 50
-        },
-        {
-          "modalidade": 6,
-          "pagina": 1,
-          "total_paginas": 969,
-          "registros": 50
-        },
-        {
-          "modalidade": 4,
-          "pagina": 1,
-          "total_paginas": 152,
-          "registros": 50
-        },
-        {
-          "modalidade": 7,
-          "pagina": 1,
-          "total_paginas": 24,
-          "registros": 50
-        },
-        {
-          "modalidade": 5,
-          "pagina": 1,
-          "total_paginas": 9,
-          "registros": 50
-        },
-        {
-          "modalidade": 12,
-          "pagina": 1,
-          "total_paginas": 62,
-          "registros": 50
-        },
-        {
-          "modalidade": 8,
-          "pagina": 1868,
-          "total_paginas": 1868,
-          "registros": 43
-        },
-        {
-          "modalidade": 6,
-          "pagina": 969,
-          "total_paginas": 969,
-          "registros": 15
-        },
-        {
-          "modalidade": 4,
-          "pagina": 152,
-          "total_paginas": 152,
-          "registros": 41
-        },
-        {
-          "modalidade": 7,
-          "pagina": 24,
-          "total_paginas": 24,
-          "registros": 1
-        },
-        {
-          "modalidade": 5,
-          "pagina": 9,
-          "total_paginas": 9,
-          "registros": 32
-        },
-        {
-          "modalidade": 12,
-          "pagina": 62,
-          "total_paginas": 62,
-          "registros": 1
-        },
-        {
-          "modalidade": 8,
-          "pagina": 1867,
-          "total_paginas": 1868,
-          "registros": 50
-        },
-        {
-          "modalidade": 6,
-          "pagina": 968,
-          "total_paginas": 969,
-          "registros": 50
-        },
-        {
-          "modalidade": 4,
-          "pagina": 151,
-          "total_paginas": 152,
-          "registros": 50
-        },
-        {
-          "modalidade": 7,
-          "pagina": 23,
-          "total_paginas": 24,
-          "registros": 50
-        },
-        {
-          "modalidade": 5,
-          "pagina": 8,
-          "total_paginas": 9,
-          "registros": 50
-        },
-        {
-          "modalidade": 12,
-          "pagina": 61,
-          "total_paginas": 62,
-          "registros": 50
-        },
-        {
-          "modalidade": 8,
-          "pagina": 1866,
-          "total_paginas": 1868,
-          "registros": 50
-        },
-        {
-          "modalidade": 6,
-          "pagina": 967,
-          "total_paginas": 969,
-          "registros": 50
-        },
-        {
-          "modalidade": 4,
-          "pagina": 150,
-          "total_paginas": 152,
-          "registros": 50
-        }
-      ],
+      "consultas": [],
       "cobertura_completa": false
     },
     {
@@ -196,7 +76,7 @@
       "url": "https://dadosabertos.compras.gov.br/modulo-contratacoes/1_consultarContratacoes_PNCP_14133",
       "status": "parcial",
       "paginas_consultadas": 30,
-      "registros_examinados": 13911,
+      "registros_examinados": 14081,
       "candidatos": 0,
       "falhas": [],
       "detalhes": [
@@ -214,7 +94,7 @@
         {
           "modalidade": 6,
           "pagina": 1,
-          "total_paginas": 93,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -237,26 +117,26 @@
         },
         {
           "modalidade": 6,
-          "pagina": 93,
-          "total_paginas": 93,
-          "registros": 352
+          "pagina": 94,
+          "total_paginas": 94,
+          "registros": 281
         },
         {
           "modalidade": 5,
           "pagina": 71,
           "total_paginas": 71,
-          "registros": 181
+          "registros": 405
         },
         {
           "modalidade": 3,
           "pagina": 7,
           "total_paginas": 7,
-          "registros": 378
+          "registros": 395
         },
         {
           "modalidade": 6,
-          "pagina": 92,
-          "total_paginas": 93,
+          "pagina": 93,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -273,8 +153,8 @@
         },
         {
           "modalidade": 6,
-          "pagina": 91,
-          "total_paginas": 93,
+          "pagina": 92,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -291,8 +171,8 @@
         },
         {
           "modalidade": 6,
-          "pagina": 90,
-          "total_paginas": 93,
+          "pagina": 91,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -309,8 +189,8 @@
         },
         {
           "modalidade": 6,
-          "pagina": 89,
-          "total_paginas": 93,
+          "pagina": 90,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -327,8 +207,8 @@
         },
         {
           "modalidade": 6,
-          "pagina": 88,
-          "total_paginas": 93,
+          "pagina": 89,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -345,8 +225,8 @@
         },
         {
           "modalidade": 6,
-          "pagina": 87,
-          "total_paginas": 93,
+          "pagina": 88,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -357,8 +237,8 @@
         },
         {
           "modalidade": 6,
-          "pagina": 86,
-          "total_paginas": 93,
+          "pagina": 87,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -369,8 +249,8 @@
         },
         {
           "modalidade": 6,
-          "pagina": 85,
-          "total_paginas": 93,
+          "pagina": 86,
+          "total_paginas": 94,
           "registros": 500
         },
         {
@@ -381,8 +261,8 @@
         },
         {
           "modalidade": 6,
-          "pagina": 84,
-          "total_paginas": 93,
+          "pagina": 85,
+          "total_paginas": 94,
           "registros": 500
         },
         {
