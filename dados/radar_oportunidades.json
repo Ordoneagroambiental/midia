@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "19/12/2026 20:17 (horário de Brasília)",
+  "atualizado_em": "20/12/2026 02:30 (horário de Brasília)",
   "status": "coleta_contingencial",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -26,7 +26,7 @@
     "pncp_falhas": 2,
     "pncp_retentativas_429": 0,
     "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 17701,
+    "compras_gov_registros_examinados": 17706,
     "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
@@ -34,8 +34,8 @@
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP indisponível após 3 tentativas: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261219&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (Caused",
       "PNCP indisponível após 3 tentativas: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261220&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (Caused",
+      "PNCP indisponível após 3 tentativas: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261221&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (Caused",
       "PNCP: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /app/editais (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate",
       "BNDES Floresta Viva: ConnectionError: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/desenvolvimento-sustentavel/parcerias/floresta-viva (Caused by NewConnectionError(\"HTTPSConnection(host",
       "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
