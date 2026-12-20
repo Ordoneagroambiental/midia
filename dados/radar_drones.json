@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-20T09:50:57.583069-03:00",
-  "ultima_coleta_concluida_em": "2026-12-20T09:50:57.583069-03:00",
+  "gerado_em": "2026-12-20T15:49:52.382788-03:00",
+  "ultima_coleta_concluida_em": "2026-12-20T15:49:52.382788-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -43,18 +43,11 @@
     {
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
-      "status": "falha",
-      "paginas_consultadas": 0,
-      "registros_examinados": 0,
+      "status": "parcial",
+      "paginas_consultadas": 25,
+      "registros_examinados": 1091,
       "candidatos": 0,
-      "falhas": [
-        "Modalidade 8, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 6, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 4, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 7, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 5, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g",
-        "Modalidade 12, página 1: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.g"
-      ],
+      "falhas": [],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
         "Brasil, publicações de 2026-11-05 a 2026-12-20; modalidades [8, 6, 4, 7, 5, 12]."
@@ -68,7 +61,158 @@
         5,
         12
       ],
-      "consultas": [],
+      "consultas": [
+        {
+          "modalidade": 8,
+          "pagina": 1,
+          "total_paginas": 1812,
+          "registros": 50
+        },
+        {
+          "modalidade": 6,
+          "pagina": 1,
+          "total_paginas": 936,
+          "registros": 50
+        },
+        {
+          "modalidade": 4,
+          "pagina": 1,
+          "total_paginas": 147,
+          "registros": 50
+        },
+        {
+          "modalidade": 7,
+          "pagina": 1,
+          "total_paginas": 23,
+          "registros": 50
+        },
+        {
+          "modalidade": 5,
+          "pagina": 1,
+          "total_paginas": 9,
+          "registros": 50
+        },
+        {
+          "modalidade": 12,
+          "pagina": 1,
+          "total_paginas": 60,
+          "registros": 50
+        },
+        {
+          "modalidade": 8,
+          "pagina": 1812,
+          "total_paginas": 1812,
+          "registros": 38
+        },
+        {
+          "modalidade": 6,
+          "pagina": 936,
+          "total_paginas": 936,
+          "registros": 12
+        },
+        {
+          "modalidade": 4,
+          "pagina": 147,
+          "total_paginas": 147,
+          "registros": 30
+        },
+        {
+          "modalidade": 7,
+          "pagina": 23,
+          "total_paginas": 23,
+          "registros": 24
+        },
+        {
+          "modalidade": 5,
+          "pagina": 9,
+          "total_paginas": 9,
+          "registros": 18
+        },
+        {
+          "modalidade": 12,
+          "pagina": 60,
+          "total_paginas": 60,
+          "registros": 19
+        },
+        {
+          "modalidade": 8,
+          "pagina": 1811,
+          "total_paginas": 1812,
+          "registros": 50
+        },
+        {
+          "modalidade": 6,
+          "pagina": 935,
+          "total_paginas": 936,
+          "registros": 50
+        },
+        {
+          "modalidade": 4,
+          "pagina": 146,
+          "total_paginas": 147,
+          "registros": 50
+        },
+        {
+          "modalidade": 7,
+          "pagina": 22,
+          "total_paginas": 23,
+          "registros": 50
+        },
+        {
+          "modalidade": 5,
+          "pagina": 8,
+          "total_paginas": 9,
+          "registros": 50
+        },
+        {
+          "modalidade": 12,
+          "pagina": 59,
+          "total_paginas": 60,
+          "registros": 50
+        },
+        {
+          "modalidade": 8,
+          "pagina": 1810,
+          "total_paginas": 1812,
+          "registros": 50
+        },
+        {
+          "modalidade": 6,
+          "pagina": 934,
+          "total_paginas": 936,
+          "registros": 50
+        },
+        {
+          "modalidade": 4,
+          "pagina": 145,
+          "total_paginas": 147,
+          "registros": 50
+        },
+        {
+          "modalidade": 7,
+          "pagina": 21,
+          "total_paginas": 23,
+          "registros": 50
+        },
+        {
+          "modalidade": 5,
+          "pagina": 7,
+          "total_paginas": 9,
+          "registros": 50
+        },
+        {
+          "modalidade": 12,
+          "pagina": 58,
+          "total_paginas": 60,
+          "registros": 50
+        },
+        {
+          "modalidade": 8,
+          "pagina": 1809,
+          "total_paginas": 1812,
+          "registros": 50
+        }
+      ],
       "cobertura_completa": false
     },
     {
