@@ -1,15 +1,15 @@
 {
   "versao": "6.9",
-  "atualizado_em": "20/12/2026 09:46 (horário de Brasília)",
-  "status": "coleta_contingencial",
+  "atualizado_em": "20/12/2026 15:45 (horário de Brasília)",
+  "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
   "resumo": {
-    "total": 5,
-    "brasil": 5,
+    "total": 6,
+    "brasil": 6,
     "goianesia_regiao": 0,
     "goias": 1,
-    "demandas_formais": 5,
+    "demandas_formais": 6,
     "sinais_ambientais": 0,
     "prioritarios_mce_pca_pgrs": 0,
     "oportunidades_rapidas": 0,
@@ -18,13 +18,13 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 85,
+    "requisicoes": 118,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 0,
-    "pncp_respostas_validas": 0,
-    "pncp_falhas": 2,
-    "pncp_retentativas_429": 0,
+    "pncp_registros_examinados": 715,
+    "pncp_respostas_validas": 20,
+    "pncp_falhas": 4,
+    "pncp_retentativas_429": 12,
     "compras_gov_respostas_validas": 38,
     "compras_gov_registros_examinados": 17706,
     "compras_gov_paginas_examinadas": 38,
@@ -34,17 +34,21 @@
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP indisponível após 3 tentativas: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261220&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (Caused",
-      "PNCP indisponível após 3 tentativas: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/proposta?dataFinal=20261221&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 (Caused",
-      "PNCP: SSLError: HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /app/editais (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
       "BNDES Floresta Viva: ConnectionError: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/desenvolvimento-sustentavel/parcerias/floresta-viva (Caused by NewConnectionError(\"HTTPSConnection(host",
-      "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
+      "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi",
+      "SEMAD Goiás — Licitações: ReadTimeout: HTTPSConnectionPool(host='goias.gov.br', port=443): Read timed out. (read timeout=18)"
     ],
     "avisos": [
-      "PNCP: circuito temporariamente interrompido após duas falhas; acionando a contingência oficial.",
-      "PNCP publicação não repetida porque a fonte já falhou; contingência antecipada.",
-      "Aprofundamento: ReadTimeout: HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=16)",
-      "PNCP indisponível; coleta nacional concluída pela contingência oficial do Compras.gov."
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
     ]
   },
   "items": [
@@ -99,7 +103,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 19,
+      "dias_restantes": 18,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -151,7 +155,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 36,
+      "dias_restantes": 35,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -203,9 +207,60 @@
         "Engenharia de infraestrutura / obras"
       ],
       "siglas_ambiguas": [],
-      "dias_restantes": 2,
+      "dias_restantes": 1,
       "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
+    },
+    {
+      "id": "04892707002235-1-000064/2026",
+      "tipo": "DEMANDA FORMAL",
+      "confirmacao": "PRÉ-SELECIONADO",
+      "fonte": "PNCP",
+      "titulo": "Contratação de empresa especializada para a Elaboração de Projeto Básico e Executivo para Contenções visando solucionar as inconformidades geológicas nos taludes em segmentos compreendidos entre as Serras da Criminosa, do Mangaval e da Jacobina e Elaboração de Estudos Ambientais necessários para a obtenção de Licença P",
+      "municipio": "Cuiabá",
+      "uf": "MT",
+      "regiao_prioridade": "Brasil",
+      "organizacao": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
+      "data_publicacao": "2026-10-27T04:03:08",
+      "prazo": "2026-12-22T10:30:00",
+      "valor_estimado": 3718490.11,
+      "modalidade": "Concorrência - Eletrônica",
+      "servicos_ordone": [
+        "Licenciamento e regularização ambiental"
+      ],
+      "tipo_aderencia": "PARCERIA_NECESSARIA",
+      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
+      "relacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "status_leitura_edital": "LEITURA INCOMPLETA",
+      "documentos_analisados": [],
+      "requisitos_minimos": [],
+      "analise_elegibilidade": "LEITURA INCOMPLETA",
+      "pendencias_identificadas": [
+        "Abrir edital e anexos manualmente"
+      ],
+      "palavras_encontradas": [
+        "estudos ambientais",
+        "portfólio:Licenciamento e regularização ambiental",
+        "grupo:ambiental"
+      ],
+      "score": 65,
+      "prioridade": "MÉDIA",
+      "url": "https://pncp.gov.br/app/editais/04892707002235/2026/64",
+      "numero_controle_pncp": "04892707002235-1-000064/2026",
+      "escopo_coleta": "Brasil",
+      "fase_pncp": "proposta",
+      "documentos_prioritarios": [],
+      "aderencia_maxima": false,
+      "classe_aderencia": "C",
+      "classificacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
+      "oportunidade_rapida": false,
+      "parceria_necessaria": [
+        "Engenharia de infraestrutura / obras"
+      ],
+      "siglas_ambiguas": [],
+      "dias_restantes": 1,
+      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
+      "proxima_acao": "Abrir o edital/aviso oficial, validar escopo, habilitação, prazo, local de execução e viabilidade de proposta."
     },
     {
       "id": "46374500000194-1-010297/2026",
@@ -302,7 +357,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 54,
+      "dias_restantes": 53,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     }
