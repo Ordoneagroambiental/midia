@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-20T20:50:56.849874-03:00",
-  "ultima_coleta_concluida_em": "2026-12-20T20:50:56.849874-03:00",
+  "gerado_em": "2026-12-21T03:16:54.125417-03:00",
+  "ultima_coleta_concluida_em": "2026-12-21T03:16:54.125417-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -57,7 +57,7 @@
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
-        "Brasil, publicações de 2026-11-05 a 2026-12-20; modalidades [8, 6, 4, 7, 5, 12]."
+        "Brasil, publicações de 2026-11-06 a 2026-12-21; modalidades [8, 6, 4, 7, 5, 12]."
       ],
       "dias_publicacao": 45,
       "modalidades_planejadas": [
@@ -76,12 +76,12 @@
       "url": "https://dadosabertos.compras.gov.br/modulo-contratacoes/1_consultarContratacoes_PNCP_14133",
       "status": "parcial",
       "paginas_consultadas": 30,
-      "registros_examinados": 14144,
+      "registros_examinados": 14135,
       "candidatos": 0,
       "falhas": [],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
-        "Brasil, publicações de 2026-08-22 a 2026-12-20; modalidades [6, 5, 3, 12]."
+        "Brasil, publicações de 2026-08-23 a 2026-12-21; modalidades [6, 5, 3, 12]."
       ],
       "dias_publicacao": 120,
       "modalidades_planejadas": [
@@ -119,19 +119,19 @@
           "modalidade": 6,
           "pagina": 93,
           "total_paginas": 93,
-          "registros": 303
+          "registros": 300
         },
         {
           "modalidade": 5,
           "pagina": 70,
           "total_paginas": 70,
-          "registros": 493
+          "registros": 489
         },
         {
           "modalidade": 3,
           "pagina": 7,
           "total_paginas": 7,
-          "registros": 348
+          "registros": 346
         },
         {
           "modalidade": 6,
