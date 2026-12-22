@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-12-22T06:59:08.280276+00:00",
+  "atualizado_em": "2026-12-22T19:36:10.328765+00:00",
   "regra": "Somente fonte oficial; abertura só é anunciada com edital e prazo vigentes.",
   "itens": [
     {
@@ -20,8 +20,8 @@
       "fonte": "Semad Goiás",
       "url": "https://goias.gov.br/meioambiente/psa-cerrado-em-pe/",
       "verificado_em": "2026-12-22",
-      "fonte_disponivel": false,
-      "http_status": 403
+      "fonte_disponivel": true,
+      "http_status": 200
     },
     {
       "id": "psa-comunidades-tradicionais",
@@ -40,8 +40,8 @@
       "fonte": "Semad Goiás",
       "url": "https://goias.gov.br/meioambiente/psa-comunidades-tradicionais/",
       "verificado_em": "2026-12-22",
-      "fonte_disponivel": false,
-      "http_status": 403
+      "fonte_disponivel": true,
+      "http_status": 200
     },
     {
       "id": "portal-ambiental-semad",
@@ -60,7 +60,7 @@
       "fonte": "Semad Goiás",
       "url": "https://portal.meioambiente.go.gov.br/",
       "verificado_em": "2026-12-22",
-      "fonte_disponivel": false,
+      "fonte_disponivel": true,
       "http_status": 200
     }
   ]
