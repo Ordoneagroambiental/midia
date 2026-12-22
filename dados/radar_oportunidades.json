@@ -1,15 +1,15 @@
 {
   "versao": "6.9",
-  "atualizado_em": "22/12/2026 03:57 (horário de Brasília)",
+  "atualizado_em": "22/12/2026 13:04 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
   "resumo": {
-    "total": 6,
-    "brasil": 6,
+    "total": 4,
+    "brasil": 4,
     "goianesia_regiao": 0,
     "goias": 1,
-    "demandas_formais": 6,
+    "demandas_formais": 4,
     "sinais_ambientais": 0,
     "prioritarios_mce_pca_pgrs": 0,
     "oportunidades_rapidas": 0,
@@ -18,27 +18,27 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 119,
-    "pncp_proposta": 1,
+    "requisicoes": 99,
+    "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 1408,
-    "pncp_respostas_validas": 32,
+    "pncp_registros_examinados": 533,
+    "pncp_respostas_validas": 13,
     "pncp_falhas": 1,
-    "pncp_retentativas_429": 2,
+    "pncp_retentativas_429": 0,
     "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 17996,
+    "compras_gov_registros_examinados": 17288,
     "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
-    "compras_gov_itens": 5,
+    "compras_gov_itens": 4,
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: ReadTimeout: HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=12)",
       "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     ],
     "avisos": [
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
       "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
     ]
   },
@@ -94,7 +94,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 17,
+      "dias_restantes": 16,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -146,112 +146,9 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 34,
+      "dias_restantes": 33,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
-    },
-    {
-      "id": "04892707002235-1-000064/2026",
-      "tipo": "DEMANDA FORMAL",
-      "confirmacao": "PRÉ-SELECIONADO",
-      "fonte": "Compras.gov — Dados Abertos",
-      "titulo": "Contratação de empresa especializada para a Elaboração de Projeto Básico e Executivo para Contenções visando solucionar as inconformidades geológicas nos taludes em segmentos compreendidos entre as Serras da Criminosa, do Mangaval e da Jacobina e Elaboração de Estudos Ambientais necessários para a obtenção de Licença Prévia (LP) e Licença de Instalação (LI) e Elaboração de Estudos, Projetos Básico (inclusive Desapropriação) e Executivo de Engenharia para a Execução de Obras de Implantação e Pavimentação da Variante da Serra do Mangaval, na Rodovia BR-070/MT, Lote Único, conforme condições estabelecidas no Edital e seus anexos",
-      "municipio": "CUIABÁ",
-      "uf": "MT",
-      "regiao_prioridade": "Brasil",
-      "organizacao": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
-      "data_publicacao": "2026-10-27T04:03:08",
-      "prazo": "2026-12-22T10:30:00",
-      "valor_estimado": 3718490.11,
-      "modalidade": "Concorrência - Eletrônica",
-      "situacao_compra": "Divulgada no PNCP",
-      "servicos_ordone": [
-        "Licenciamento e regularização ambiental"
-      ],
-      "tipo_aderencia": "PARCERIA_NECESSARIA",
-      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
-      "relacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
-      "status_leitura_edital": "LEITURA INCOMPLETA",
-      "documentos_analisados": [],
-      "requisitos_minimos": [],
-      "analise_elegibilidade": "LEITURA INCOMPLETA",
-      "pendencias_identificadas": [
-        "Abrir edital e anexos oficiais antes de decidir pela participação"
-      ],
-      "palavras_encontradas": [
-        "estudos ambientais",
-        "portfólio:Licenciamento e regularização ambiental",
-        "grupo:ambiental"
-      ],
-      "score": 65,
-      "prioridade": "MÉDIA",
-      "url": "https://pncp.gov.br/app/editais/04892707002235/2026/64",
-      "numero_controle_pncp": "04892707002235-1-000064/2026",
-      "escopo_coleta": "Brasil",
-      "fase_pncp": "contingencia_compras_gov",
-      "documentos_prioritarios": [],
-      "aderencia_maxima": false,
-      "classe_aderencia": "C",
-      "classificacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
-      "oportunidade_rapida": false,
-      "parceria_necessaria": [
-        "Engenharia de infraestrutura / obras"
-      ],
-      "siglas_ambiguas": [],
-      "dias_restantes": 0,
-      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
-      "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
-    },
-    {
-      "id": "04892707002235-1-000064/2026",
-      "tipo": "DEMANDA FORMAL",
-      "confirmacao": "PRÉ-SELECIONADO",
-      "fonte": "PNCP",
-      "titulo": "Contratação de empresa especializada para a Elaboração de Projeto Básico e Executivo para Contenções visando solucionar as inconformidades geológicas nos taludes em segmentos compreendidos entre as Serras da Criminosa, do Mangaval e da Jacobina e Elaboração de Estudos Ambientais necessários para a obtenção de Licença P",
-      "municipio": "Cuiabá",
-      "uf": "MT",
-      "regiao_prioridade": "Brasil",
-      "organizacao": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
-      "data_publicacao": "2026-10-27T04:03:08",
-      "prazo": "2026-12-22T10:30:00",
-      "valor_estimado": 3718490.11,
-      "modalidade": "Concorrência - Eletrônica",
-      "servicos_ordone": [
-        "Licenciamento e regularização ambiental"
-      ],
-      "tipo_aderencia": "PARCERIA_NECESSARIA",
-      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
-      "relacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
-      "status_leitura_edital": "LEITURA INCOMPLETA",
-      "documentos_analisados": [],
-      "requisitos_minimos": [],
-      "analise_elegibilidade": "LEITURA INCOMPLETA",
-      "pendencias_identificadas": [
-        "Abrir edital e anexos manualmente"
-      ],
-      "palavras_encontradas": [
-        "estudos ambientais",
-        "portfólio:Licenciamento e regularização ambiental",
-        "grupo:ambiental"
-      ],
-      "score": 65,
-      "prioridade": "MÉDIA",
-      "url": "https://pncp.gov.br/app/editais/04892707002235/2026/64",
-      "numero_controle_pncp": "04892707002235-1-000064/2026",
-      "escopo_coleta": "Brasil",
-      "fase_pncp": "proposta",
-      "documentos_prioritarios": [],
-      "aderencia_maxima": false,
-      "classe_aderencia": "C",
-      "classificacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
-      "oportunidade_rapida": false,
-      "parceria_necessaria": [
-        "Engenharia de infraestrutura / obras"
-      ],
-      "siglas_ambiguas": [],
-      "dias_restantes": 0,
-      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
-      "proxima_acao": "Abrir o edital/aviso oficial, validar escopo, habilitação, prazo, local de execução e viabilidade de proposta."
     },
     {
       "id": "46374500000194-1-010297/2026",
@@ -298,7 +195,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 7,
+      "dias_restantes": 6,
       "prazo_interno_decisao": "Decidir em até 24 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
