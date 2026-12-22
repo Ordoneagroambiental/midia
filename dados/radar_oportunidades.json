@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "21/12/2026 20:14 (horário de Brasília)",
+  "atualizado_em": "22/12/2026 03:57 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -19,14 +19,14 @@
   },
   "diagnostico_coleta": {
     "requisicoes": 119,
-    "pncp_proposta": 0,
+    "pncp_proposta": 1,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 808,
-    "pncp_respostas_validas": 22,
-    "pncp_falhas": 3,
-    "pncp_retentativas_429": 10,
+    "pncp_registros_examinados": 1408,
+    "pncp_respostas_validas": 32,
+    "pncp_falhas": 1,
+    "pncp_retentativas_429": 2,
     "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 18079,
+    "compras_gov_registros_examinados": 17996,
     "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
@@ -35,14 +35,9 @@
     "paginas_aprofundadas": 30,
     "erros": [
       "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP indisponível após 3 tentativas: HTTP 429",
       "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     ],
     "avisos": [
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
     ]
