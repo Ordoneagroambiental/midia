@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-22T13:09:42.258982-03:00",
-  "ultima_coleta_concluida_em": "2026-12-22T13:09:42.258982-03:00",
+  "gerado_em": "2026-12-22T18:40:50.330973-03:00",
+  "ultima_coleta_concluida_em": "2026-12-22T18:40:50.330973-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -43,12 +43,17 @@
     {
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
-      "status": "parcial",
-      "paginas_consultadas": 20,
-      "registros_examinados": 816,
+      "status": "falha",
+      "paginas_consultadas": 0,
+      "registros_examinados": 0,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 4, página 139: TimeoutError: The read operation timed out"
+        "Modalidade 8, página 1: RemoteDisconnected: Remote end closed connection without response",
+        "Modalidade 6, página 1: RemoteDisconnected: Remote end closed connection without response",
+        "Modalidade 4, página 1: RemoteDisconnected: Remote end closed connection without response",
+        "Modalidade 7, página 1: RemoteDisconnected: Remote end closed connection without response",
+        "Modalidade 5, página 1: RemoteDisconnected: Remote end closed connection without response",
+        "Modalidade 12, página 1: RemoteDisconnected: Remote end closed connection without response"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
@@ -63,128 +68,7 @@
         5,
         12
       ],
-      "consultas": [
-        {
-          "modalidade": 8,
-          "pagina": 1,
-          "total_paginas": 1744,
-          "registros": 50
-        },
-        {
-          "modalidade": 6,
-          "pagina": 1,
-          "total_paginas": 893,
-          "registros": 50
-        },
-        {
-          "modalidade": 4,
-          "pagina": 1,
-          "total_paginas": 141,
-          "registros": 50
-        },
-        {
-          "modalidade": 7,
-          "pagina": 1,
-          "total_paginas": 23,
-          "registros": 50
-        },
-        {
-          "modalidade": 5,
-          "pagina": 1,
-          "total_paginas": 9,
-          "registros": 50
-        },
-        {
-          "modalidade": 12,
-          "pagina": 1,
-          "total_paginas": 58,
-          "registros": 50
-        },
-        {
-          "modalidade": 8,
-          "pagina": 1744,
-          "total_paginas": 1744,
-          "registros": 18
-        },
-        {
-          "modalidade": 6,
-          "pagina": 893,
-          "total_paginas": 893,
-          "registros": 31
-        },
-        {
-          "modalidade": 4,
-          "pagina": 141,
-          "total_paginas": 141,
-          "registros": 41
-        },
-        {
-          "modalidade": 7,
-          "pagina": 23,
-          "total_paginas": 23,
-          "registros": 1
-        },
-        {
-          "modalidade": 5,
-          "pagina": 9,
-          "total_paginas": 9,
-          "registros": 3
-        },
-        {
-          "modalidade": 12,
-          "pagina": 58,
-          "total_paginas": 58,
-          "registros": 22
-        },
-        {
-          "modalidade": 8,
-          "pagina": 1743,
-          "total_paginas": 1744,
-          "registros": 50
-        },
-        {
-          "modalidade": 6,
-          "pagina": 892,
-          "total_paginas": 893,
-          "registros": 50
-        },
-        {
-          "modalidade": 4,
-          "pagina": 140,
-          "total_paginas": 141,
-          "registros": 50
-        },
-        {
-          "modalidade": 7,
-          "pagina": 22,
-          "total_paginas": 23,
-          "registros": 50
-        },
-        {
-          "modalidade": 5,
-          "pagina": 8,
-          "total_paginas": 9,
-          "registros": 50
-        },
-        {
-          "modalidade": 12,
-          "pagina": 57,
-          "total_paginas": 58,
-          "registros": 50
-        },
-        {
-          "modalidade": 8,
-          "pagina": 1742,
-          "total_paginas": 1744,
-          "registros": 50
-        },
-        {
-          "modalidade": 6,
-          "pagina": 891,
-          "total_paginas": 893,
-          "registros": 50
-        }
-      ],
+      "consultas": [],
       "cobertura_completa": false
     },
     {
