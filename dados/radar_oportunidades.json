@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "22/12/2026 23:45 (horário de Brasília)",
+  "atualizado_em": "23/12/2026 08:47 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,32 +18,26 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 113,
+    "requisicoes": 95,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 712,
-    "pncp_respostas_validas": 20,
-    "pncp_falhas": 3,
-    "pncp_retentativas_429": 8,
-    "compras_gov_respostas_validas": 37,
-    "compras_gov_registros_examinados": 16788,
-    "compras_gov_paginas_examinadas": 37,
+    "pncp_registros_examinados": 359,
+    "pncp_respostas_validas": 9,
+    "pncp_falhas": 0,
+    "pncp_retentativas_429": 0,
+    "compras_gov_respostas_validas": 38,
+    "compras_gov_registros_examinados": 17754,
+    "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
-    "compras_gov_falhas": 1,
+    "compras_gov_falhas": 0,
     "compras_gov_itens": 4,
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP indisponível após 3 tentativas: HTTP 429",
-      "Compras.gov modalidade 5, página 18: ReadTimeout: HTTPSConnectionPool(host='dadosabertos.compras.gov.br', port=443): Read timed out. (read timeout=30)",
       "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     ],
     "avisos": [
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
       "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
     ]
   },
