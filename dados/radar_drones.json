@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-22T18:40:50.330973-03:00",
-  "ultima_coleta_concluida_em": "2026-12-22T18:40:50.330973-03:00",
+  "gerado_em": "2026-12-22T23:55:04.555475-03:00",
+  "ultima_coleta_concluida_em": "2026-12-22T23:55:04.555475-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -48,12 +48,12 @@
       "registros_examinados": 0,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 8, página 1: RemoteDisconnected: Remote end closed connection without response",
-        "Modalidade 6, página 1: RemoteDisconnected: Remote end closed connection without response",
-        "Modalidade 4, página 1: RemoteDisconnected: Remote end closed connection without response",
-        "Modalidade 7, página 1: RemoteDisconnected: Remote end closed connection without response",
-        "Modalidade 5, página 1: RemoteDisconnected: Remote end closed connection without response",
-        "Modalidade 12, página 1: RemoteDisconnected: Remote end closed connection without response"
+        "Modalidade 8, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 6, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 4, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 7, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 5, página 1: URLError: <urlopen error timed out>",
+        "Modalidade 12, página 1: URLError: <urlopen error timed out>"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
