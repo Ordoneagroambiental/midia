@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-23T16:18:36.333180-03:00",
-  "ultima_coleta_concluida_em": "2026-12-23T16:18:36.333180-03:00",
+  "gerado_em": "2026-12-23T21:47:13.519470-03:00",
+  "ultima_coleta_concluida_em": "2026-12-23T21:47:13.519470-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -49,9 +49,9 @@
       "candidatos": 0,
       "falhas": [
         "Modalidade 8, página 1: TimeoutError: The read operation timed out",
-        "Modalidade 6, página 1: TimeoutError: The read operation timed out",
         "Modalidade 5, página 1: TimeoutError: The read operation timed out",
-        "Modalidade 4, página 143: TimeoutError: The read operation timed out"
+        "Modalidade 12, página 1: TimeoutError: The read operation timed out",
+        "Modalidade 6, página 907: TimeoutError: The read operation timed out"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
@@ -68,21 +68,21 @@
       ],
       "consultas": [
         {
+          "modalidade": 6,
+          "pagina": 1,
+          "total_paginas": 907,
+          "registros": 50
+        },
+        {
           "modalidade": 4,
           "pagina": 1,
-          "total_paginas": 143,
+          "total_paginas": 144,
           "registros": 50
         },
         {
           "modalidade": 7,
           "pagina": 1,
           "total_paginas": 23,
-          "registros": 50
-        },
-        {
-          "modalidade": 12,
-          "pagina": 1,
-          "total_paginas": 59,
           "registros": 50
         }
       ],
