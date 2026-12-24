@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "23/12/2026 21:41 (horário de Brasília)",
+  "atualizado_em": "24/12/2026 06:09 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,15 +18,15 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 95,
+    "requisicoes": 108,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 384,
-    "pncp_respostas_validas": 11,
+    "pncp_registros_examinados": 1117,
+    "pncp_respostas_validas": 28,
     "pncp_falhas": 0,
     "pncp_retentativas_429": 0,
     "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 17754,
+    "compras_gov_registros_examinados": 18012,
     "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
@@ -39,7 +39,6 @@
       "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
     ],
     "avisos": [
-      "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
       "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
     ]
   },
@@ -82,7 +81,7 @@
         "grupo:solo_agua",
         "recuperação de áreas"
       ],
-      "score": 86,
+      "score": 91,
       "prioridade": "ALTA",
       "url": "https://pncp.gov.br/app/editais/01285170000122/2026/7",
       "numero_controle_pncp": "01285170000122-1-000007/2026",
