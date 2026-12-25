@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2026-12-25T03:56:51.535626-03:00",
-  "ultima_coleta_concluida_em": "2026-12-25T03:56:51.535626-03:00",
+  "gerado_em": "2026-12-25T12:59:19.569636-03:00",
+  "ultima_coleta_concluida_em": "2026-12-25T12:59:19.569636-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -44,13 +44,12 @@
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
       "status": "parcial",
-      "paginas_consultadas": 6,
-      "registros_examinados": 300,
+      "paginas_consultadas": 13,
+      "registros_examinados": 508,
       "candidatos": 0,
       "falhas": [
         "Modalidade 8, página 1753: TimeoutError: The read operation timed out",
-        "Modalidade 6, página 891: TimeoutError: The read operation timed out",
-        "Modalidade 4, página 142: TimeoutError: The read operation timed out"
+        "Modalidade 7, página 22: TimeoutError: The read operation timed out"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
@@ -101,6 +100,48 @@
           "pagina": 1,
           "total_paginas": 58,
           "registros": 50
+        },
+        {
+          "modalidade": 6,
+          "pagina": 891,
+          "total_paginas": 891,
+          "registros": 23
+        },
+        {
+          "modalidade": 4,
+          "pagina": 142,
+          "total_paginas": 142,
+          "registros": 18
+        },
+        {
+          "modalidade": 7,
+          "pagina": 23,
+          "total_paginas": 23,
+          "registros": 10
+        },
+        {
+          "modalidade": 5,
+          "pagina": 9,
+          "total_paginas": 9,
+          "registros": 8
+        },
+        {
+          "modalidade": 12,
+          "pagina": 58,
+          "total_paginas": 58,
+          "registros": 49
+        },
+        {
+          "modalidade": 6,
+          "pagina": 890,
+          "total_paginas": 891,
+          "registros": 50
+        },
+        {
+          "modalidade": 4,
+          "pagina": 141,
+          "total_paginas": 142,
+          "registros": 50
         }
       ],
       "cobertura_completa": false
@@ -110,7 +151,7 @@
       "url": "https://dadosabertos.compras.gov.br/modulo-contratacoes/1_consultarContratacoes_PNCP_14133",
       "status": "parcial",
       "paginas_consultadas": 30,
-      "registros_examinados": 13525,
+      "registros_examinados": 13607,
       "candidatos": 0,
       "falhas": [],
       "detalhes": [
@@ -153,13 +194,13 @@
           "modalidade": 6,
           "pagina": 92,
           "total_paginas": 92,
-          "registros": 253
+          "registros": 327
         },
         {
           "modalidade": 5,
           "pagina": 70,
           "total_paginas": 70,
-          "registros": 4
+          "registros": 12
         },
         {
           "modalidade": 3,
