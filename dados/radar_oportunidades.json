@@ -1,16 +1,16 @@
 {
   "versao": "6.9",
-  "atualizado_em": "25/12/2026 23:33 (horário de Brasília)",
+  "atualizado_em": "26/12/2026 08:15 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
   "resumo": {
-    "total": 6,
-    "brasil": 6,
+    "total": 5,
+    "brasil": 5,
     "goianesia_regiao": 0,
     "goias": 1,
     "demandas_formais": 5,
-    "sinais_ambientais": 1,
+    "sinais_ambientais": 0,
     "prioritarios_mce_pca_pgrs": 0,
     "oportunidades_rapidas": 0,
     "mce": 0,
@@ -18,15 +18,15 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 115,
+    "requisicoes": 110,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 479,
-    "pncp_respostas_validas": 22,
-    "pncp_falhas": 2,
-    "pncp_retentativas_429": 6,
+    "pncp_registros_examinados": 724,
+    "pncp_respostas_validas": 24,
+    "pncp_falhas": 1,
+    "pncp_retentativas_429": 4,
     "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 17495,
+    "compras_gov_registros_examinados": 17140,
     "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
@@ -35,16 +35,13 @@
     "paginas_aprofundadas": 30,
     "erros": [
       "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "BNDES Floresta Viva: ConnectionError: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/desenvolvimento-sustentavel/parcerias/floresta-viva (Caused by NewConnectionError(\"HTTPSConnection(host",
       "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
     ],
     "avisos": [
       "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP publicacao: limite de tempo atingido; resultado parcial preservado.",
-      "Aprofundamento: HTTPError: 503 Server Error: Backend fetch failed for url: https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas",
-      "Aprofundamento: HTTPError: 503 Server Error: Backend fetch failed for url: https://www.gov.br/mma/pt-br/assuntos/educacao-ambiental/recursos-educac"
+      "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
     ]
   },
   "items": [
@@ -307,74 +304,6 @@
       "dias_restantes": 48,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
-    },
-    {
-      "id": "24851511000185-1-000606/2026",
-      "tipo": "SINAL DE CONTRATAÇÃO",
-      "confirmacao": "CONFIRMADO",
-      "fonte": "PNCP",
-      "titulo": "[Portal de Compras Públicas] - Contratação de empresa especializada na prestação de serviços de Assessoria, Consultoria e Apoio Técnico em Engenharia Civil, bem como Supervisão Ambiental e Social, com caráter estritamente subsidiário, instrumental e complementar, destinados a apoiar as atividades de fiscalização, acomp",
-      "municipio": "Palmas",
-      "uf": "TO",
-      "regiao_prioridade": "Brasil",
-      "organizacao": "MUNICIPIO DE PALMAS",
-      "data_publicacao": "2026-11-25T13:30:16",
-      "prazo": "2027-01-21T13:45:00",
-      "valor_estimado": 53688454.8,
-      "modalidade": "Concorrência - Eletrônica",
-      "servicos_ordone": [
-        "Licenciamento e regularização ambiental",
-        "Gestão, supervisão e monitoramento ambiental"
-      ],
-      "tipo_aderencia": "PARCERIA_NECESSARIA",
-      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
-      "relacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
-      "status_leitura_edital": "ANALISADO",
-      "documentos_analisados": [
-        "EDITAL_ASSINADO.pdf",
-        "EDITAL__2__public_ASSINADO__2_.pdf",
-        "CRONOGRAMA_FISICO_FINANC.pdf"
-      ],
-      "requisitos_minimos": [
-        "Registro profissional",
-        "ART / responsabilidade técnica",
-        "Atestado de capacidade técnica",
-        "CAT / acervo técnico",
-        "Equipe técnica mínima",
-        "Qualificação econômico-financeira",
-        "Garantia",
-        "Subcontratação",
-        "ME/EPP"
-      ],
-      "analise_elegibilidade": "VERIFICAR DOCUMENTOS",
-      "pendencias_identificadas": [
-        "Confirmar atestado compatível com o objeto",
-        "Confirmar CAT/acervo técnico",
-        "Validar índices e documentos financeiros"
-      ],
-      "palavras_encontradas": [
-        "supervisão ambiental",
-        "portfólio:Gestão, supervisão e monitoramento ambiental",
-        "grupo:ambiental"
-      ],
-      "score": 45,
-      "prioridade": "ACOMPANHAR",
-      "url": "https://pncp.gov.br/app/editais/24851511000185/2026/606",
-      "numero_controle_pncp": "24851511000185-1-000606/2026",
-      "escopo_coleta": "Brasil",
-      "fase_pncp": "publicacao",
-      "documentos_prioritarios": [],
-      "aderencia_maxima": false,
-      "classe_aderencia": "C",
-      "classificacao_comercial": "PARCERIA TÉCNICA NECESSÁRIA",
-      "oportunidade_rapida": false,
-      "parceria_necessaria": [
-        "Engenharia de infraestrutura / obras"
-      ],
-      "siglas_ambiguas": [],
-      "dias_restantes": 26,
-      "prazo_interno_decisao": "Decidir em até 48 horas",
-      "proxima_acao": "Abrir a publicação oficial e verificar se há prazo de proposta, futura licitação, contratação direta ou oportunidade institucional."
     }
   ],
   "fontes_monitoradas": [
