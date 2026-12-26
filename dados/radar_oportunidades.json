@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "26/12/2026 14:51 (horário de Brasília)",
+  "atualizado_em": "26/12/2026 19:17 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,30 +18,30 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 112,
+    "requisicoes": 116,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 624,
-    "pncp_respostas_validas": 23,
-    "pncp_falhas": 2,
-    "pncp_retentativas_429": 6,
-    "compras_gov_respostas_validas": 37,
-    "compras_gov_registros_examinados": 16640,
-    "compras_gov_paginas_examinadas": 37,
+    "pncp_registros_examinados": 715,
+    "pncp_respostas_validas": 24,
+    "pncp_falhas": 3,
+    "pncp_retentativas_429": 8,
+    "compras_gov_respostas_validas": 38,
+    "compras_gov_registros_examinados": 17140,
+    "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
-    "compras_gov_falhas": 1,
+    "compras_gov_falhas": 0,
     "compras_gov_itens": 4,
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
       "PNCP indisponível após 3 tentativas: HTTP 429",
       "PNCP indisponível após 3 tentativas: HTTP 429",
-      "Compras.gov modalidade 6, página 46: ReadTimeout: HTTPSConnectionPool(host='dadosabertos.compras.gov.br', port=443): Read timed out. (read timeout=30)",
-      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
       "BNDES Floresta Viva: ConnectionError: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/desenvolvimento-sustentavel/parcerias/floresta-viva (Caused by NewConnectionError(\"HTTPSConnection(host",
       "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
     ],
     "avisos": [
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
       "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
@@ -204,7 +204,7 @@
         "Engenharia de infraestrutura / obras"
       ],
       "siglas_ambiguas": [],
-      "dias_restantes": 60,
+      "dias_restantes": 59,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -304,7 +304,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 48,
+      "dias_restantes": 47,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     }
