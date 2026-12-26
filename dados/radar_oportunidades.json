@@ -1,6 +1,6 @@
 {
   "versao": "6.9",
-  "atualizado_em": "25/12/2026 18:30 (horário de Brasília)",
+  "atualizado_em": "25/12/2026 23:33 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
@@ -18,13 +18,13 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 108,
+    "requisicoes": 115,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 530,
-    "pncp_respostas_validas": 24,
-    "pncp_falhas": 0,
-    "pncp_retentativas_429": 0,
+    "pncp_registros_examinados": 479,
+    "pncp_respostas_validas": 22,
+    "pncp_falhas": 2,
+    "pncp_retentativas_429": 6,
     "compras_gov_respostas_validas": 38,
     "compras_gov_registros_examinados": 17495,
     "compras_gov_paginas_examinadas": 38,
@@ -34,12 +34,17 @@
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTP 429",
       "BNDES Floresta Viva: ConnectionError: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/desenvolvimento-sustentavel/parcerias/floresta-viva (Caused by NewConnectionError(\"HTTPSConnection(host",
       "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
     ],
     "avisos": [
-      "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
+      "PNCP publicacao: limite de tempo atingido; resultado parcial preservado.",
+      "Aprofundamento: HTTPError: 503 Server Error: Backend fetch failed for url: https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas",
+      "Aprofundamento: HTTPError: 503 Server Error: Backend fetch failed for url: https://www.gov.br/mma/pt-br/assuntos/educacao-ambiental/recursos-educac"
     ]
   },
   "items": [
