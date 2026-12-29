@@ -1,15 +1,15 @@
 {
   "versao": "6.9",
-  "atualizado_em": "29/12/2026 09:58 (horário de Brasília)",
+  "atualizado_em": "29/12/2026 18:33 (horário de Brasília)",
   "status": "coleta_concluida",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
   "resumo": {
-    "total": 6,
-    "brasil": 6,
+    "total": 5,
+    "brasil": 5,
     "goianesia_regiao": 0,
     "goias": 1,
-    "demandas_formais": 5,
+    "demandas_formais": 4,
     "sinais_ambientais": 1,
     "prioritarios_mce_pca_pgrs": 0,
     "oportunidades_rapidas": 0,
@@ -18,24 +18,27 @@
     "pgrs": 0
   },
   "diagnostico_coleta": {
-    "requisicoes": 103,
+    "requisicoes": 101,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 424,
-    "pncp_respostas_validas": 13,
-    "pncp_falhas": 0,
+    "pncp_registros_examinados": 211,
+    "pncp_respostas_validas": 7,
+    "pncp_falhas": 1,
     "pncp_retentativas_429": 0,
-    "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 17909,
-    "compras_gov_paginas_examinadas": 38,
+    "compras_gov_respostas_validas": 34,
+    "compras_gov_registros_examinados": 15909,
+    "compras_gov_paginas_examinadas": 34,
     "compras_gov_paginas_planejadas": 38,
-    "compras_gov_falhas": 0,
+    "compras_gov_falhas": 4,
     "compras_gov_itens": 4,
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "MMA: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "PNCP indisponível após 3 tentativas: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "Compras.gov modalidade 6, página 22: ReadTimeout: HTTPSConnectionPool(host='dadosabertos.compras.gov.br', port=443): Read timed out. (read timeout=30)",
+      "Compras.gov modalidade 6, página 45: ReadTimeout: HTTPSConnectionPool(host='dadosabertos.compras.gov.br', port=443): Read timed out. (read timeout=30)",
+      "Compras.gov modalidade 7, página 20: ReadTimeout: HTTPSConnectionPool(host='dadosabertos.compras.gov.br', port=443): Read timed out. (read timeout=30)",
+      "Compras.gov modalidade 7, página 31: ReadTimeout: HTTPSConnectionPool(host='dadosabertos.compras.gov.br', port=443): Read timed out. (read timeout=30)"
     ],
     "avisos": [
       "PNCP proposta: limite de tempo atingido; resultado parcial preservado.",
@@ -94,7 +97,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 10,
+      "dias_restantes": 9,
       "prazo_interno_decisao": "Decidir em até 24 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -146,7 +149,7 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 27,
+      "dias_restantes": 26,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -199,7 +202,7 @@
         "Engenharia de infraestrutura / obras"
       ],
       "siglas_ambiguas": [],
-      "dias_restantes": 57,
+      "dias_restantes": 56,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
     },
@@ -249,71 +252,9 @@
       "oportunidade_rapida": false,
       "parceria_necessaria": [],
       "siglas_ambiguas": [],
-      "dias_restantes": 45,
+      "dias_restantes": 44,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
-    },
-    {
-      "id": "18348094000150-1-000146/2026",
-      "tipo": "DEMANDA FORMAL",
-      "confirmacao": "CONFIRMADO",
-      "fonte": "PNCP",
-      "titulo": "1.1. Contratação de empresa técnica especializada em Engenharia, por empreitada e com o menor preço global para Execução da Execução de Serviço de Hidrossemeadura em Taludes, a ser realizado em diversos pontos do Município de Aimorés/MG, incluindo mão de obras e materiais, conforme especificações constantes no Projeto(",
-      "municipio": "Aimorés",
-      "uf": "MG",
-      "regiao_prioridade": "Brasil",
-      "organizacao": "MUNICIPIO DE AIMORES",
-      "data_publicacao": "2026-12-11T09:19:54",
-      "prazo": "2026-12-29T10:00:00",
-      "valor_estimado": 245700.0,
-      "modalidade": "Concorrência - Eletrônica",
-      "servicos_ordone": [
-        "Hidrossemeadura e bioengenharia vegetal"
-      ],
-      "tipo_aderencia": "ADERENTE_DIRETO",
-      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
-      "relacao_comercial": "EXECUÇÃO DIRETA ADERENTE AO PORTFÓLIO",
-      "status_leitura_edital": "ANALISADO",
-      "documentos_analisados": [
-        "EDITAL_ANEXOS_E_MINUTA_DO_CONTRATO.pdf"
-      ],
-      "requisitos_minimos": [
-        "Registro profissional",
-        "ART / responsabilidade técnica",
-        "Atestado de capacidade técnica",
-        "CAT / acervo técnico",
-        "Equipe técnica mínima",
-        "Visita técnica",
-        "Qualificação econômico-financeira",
-        "Subcontratação",
-        "ME/EPP"
-      ],
-      "analise_elegibilidade": "VERIFICAR DOCUMENTOS",
-      "pendencias_identificadas": [
-        "Confirmar atestado compatível com o objeto",
-        "Confirmar CAT/acervo técnico",
-        "Validar índices e documentos financeiros"
-      ],
-      "palavras_encontradas": [
-        "portfólio:Hidrossemeadura e bioengenharia vegetal",
-        "grupo:ambiental"
-      ],
-      "score": 55,
-      "prioridade": "ACOMPANHAR",
-      "url": "https://pncp.gov.br/app/editais/18348094000150/2026/146",
-      "numero_controle_pncp": "18348094000150-1-000146/2026",
-      "escopo_coleta": "Brasil",
-      "fase_pncp": "proposta",
-      "documentos_prioritarios": [],
-      "aderencia_maxima": false,
-      "classe_aderencia": "A",
-      "classificacao_comercial": "EXECUÇÃO DIRETA ADERENTE AO PORTFÓLIO",
-      "oportunidade_rapida": false,
-      "parceria_necessaria": [],
-      "siglas_ambiguas": [],
-      "dias_restantes": 0,
-      "prazo_interno_decisao": "Decidir e iniciar proposta hoje",
-      "proxima_acao": "Abrir o edital/aviso oficial, validar escopo, habilitação, prazo, local de execução e viabilidade de proposta."
     },
     {
       "id": "82925652000100-1-000148/2026",
