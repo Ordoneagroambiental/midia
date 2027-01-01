@@ -1,16 +1,16 @@
 {
   "versao": "6.9",
-  "atualizado_em": "31/12/2026 20:53 (horário de Brasília)",
-  "status": "coleta_concluida",
+  "atualizado_em": "01/01/2027 04:28 (horário de Brasília)",
+  "status": "coleta_contingencial",
   "prioridade": "MCE, PCA e PGRS em todo o Brasil → projetos rápidos → bônus para GO, DF e MG",
   "modo_busca": "PROJETO RÁPIDO — MCE, PCA e PGRS com prazo vigente, objeto comprovado e triagem comercial",
   "resumo": {
-    "total": 6,
-    "brasil": 6,
+    "total": 5,
+    "brasil": 5,
     "goianesia_regiao": 0,
     "goias": 1,
     "demandas_formais": 5,
-    "sinais_ambientais": 1,
+    "sinais_ambientais": 0,
     "prioritarios_mce_pca_pgrs": 1,
     "oportunidades_rapidas": 0,
     "mce": 0,
@@ -18,15 +18,15 @@
     "pgrs": 1
   },
   "diagnostico_coleta": {
-    "requisicoes": 118,
+    "requisicoes": 86,
     "pncp_proposta": 0,
     "pncp_publicacao": 0,
-    "pncp_registros_examinados": 544,
-    "pncp_respostas_validas": 23,
-    "pncp_falhas": 4,
-    "pncp_retentativas_429": 10,
+    "pncp_registros_examinados": 0,
+    "pncp_respostas_validas": 0,
+    "pncp_falhas": 2,
+    "pncp_retentativas_429": 0,
     "compras_gov_respostas_validas": 38,
-    "compras_gov_registros_examinados": 17248,
+    "compras_gov_registros_examinados": 17893,
     "compras_gov_paginas_examinadas": 38,
     "compras_gov_paginas_planejadas": 38,
     "compras_gov_falhas": 0,
@@ -34,22 +34,16 @@
     "html_sinais": 0,
     "paginas_aprofundadas": 30,
     "erros": [
-      "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP indisponível após 3 tentativas: HTTP 429",
-      "PNCP indisponível após 3 tentativas: HTTP 429",
+      "PNCP indisponível após 3 tentativas: HTTPError: 503 Server Error: Service Unavailable for url: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270101&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50",
+      "PNCP indisponível após 3 tentativas: HTTPError: 503 Server Error: Service Unavailable for url: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270102&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50",
       "PNCP: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "BNDES Floresta Viva: ConnectionError: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/desenvolvimento-sustentavel/parcerias/floresta-viva (Caused by NewConnectionError(\"HTTPSConnection(host",
-      "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi",
-      "Prefeitura de Goianésia: ConnectTimeout: HTTPSConnectionPool(host='goianesia.go.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='goianesia.go.gov.br', port=443) at 0x7f544209c410>, 'Connection",
-      "Editais de Goianésia: ConnectTimeout: HTTPSConnectionPool(host='goianesia.go.gov.br', port=443): Max retries exceeded with url: /editais-e-publicacoes/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goianesia.go.gov.br', port=443) at 0x7f54420"
+      "Fundo Amazônia: ConnectionError: HTTPSConnectionPool(host='www.fundoamazonia.gov.br', port=443): Max retries exceeded with url: /pt/projetos/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fundoamazonia.gov.br', port=443): Failed to establi"
     ],
     "avisos": [
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP respondeu 429 após 3 tentativas; contingência preservada.",
-      "PNCP publicacao: limite de tempo atingido; resultado parcial preservado."
+      "PNCP: circuito temporariamente interrompido após duas falhas; acionando a contingência oficial.",
+      "PNCP publicação não repetida porque a fonte já falhou; contingência antecipada.",
+      "PNCP indisponível; coleta nacional concluída pela contingência oficial do Compras.gov."
     ]
   },
   "items": [
@@ -316,66 +310,6 @@
       "dias_restantes": 42,
       "prazo_interno_decisao": "Decidir em até 48 horas",
       "proxima_acao": "Abrir a fonte oficial, confirmar escopo, habilitação, horário da sessão e viabilidade antes de qualquer abordagem."
-    },
-    {
-      "id": "17695008000112-1-000180/2026",
-      "tipo": "SINAL DE CONTRATAÇÃO",
-      "confirmacao": "CONFIRMADO",
-      "fonte": "PNCP",
-      "titulo": "contratação de serviços especializados necessários à retomada e continuidade da implantação do Aterro Sanitário Municipal de Três Marias/MG, compreendendo a conclusão de etapas técnicas pendentes, a revisão e adequação dos estudos e projetos afetados pela redefinição da área útil disponível na Fazenda Consciência, bem ",
-      "municipio": "Três Marias",
-      "uf": "MG",
-      "regiao_prioridade": "Brasil",
-      "organizacao": "MUNICIPIO DE TRES MARIAS",
-      "data_publicacao": "2026-12-01T14:35:46",
-      "prazo": "2027-01-15T09:00:00",
-      "valor_estimado": 206674.38,
-      "modalidade": "Concorrência - Eletrônica",
-      "servicos_ordone": [
-        "Licenciamento e regularização ambiental"
-      ],
-      "tipo_aderencia": "ADERENTE_DIRETO",
-      "motivo_aceitacao": "Objeto contém serviço direto do portfólio Ordone.",
-      "relacao_comercial": "EXECUÇÃO DIRETA ADERENTE AO PORTFÓLIO",
-      "status_leitura_edital": "ANALISADO",
-      "documentos_analisados": [
-        "CONCORRENCIA_013_2026_ATERRO_SANITARIO.pdf"
-      ],
-      "requisitos_minimos": [
-        "Registro profissional",
-        "ART / responsabilidade técnica",
-        "CAT / acervo técnico",
-        "Qualificação econômico-financeira",
-        "Garantia",
-        "Subcontratação",
-        "ME/EPP"
-      ],
-      "analise_elegibilidade": "VERIFICAR DOCUMENTOS",
-      "pendencias_identificadas": [
-        "Confirmar CAT/acervo técnico",
-        "Validar índices e documentos financeiros"
-      ],
-      "palavras_encontradas": [
-        "licenciamento ambiental",
-        "portfólio:Licenciamento e regularização ambiental",
-        "grupo:ambiental"
-      ],
-      "score": 50,
-      "prioridade": "ACOMPANHAR",
-      "url": "https://pncp.gov.br/app/editais/17695008000112/2026/180",
-      "numero_controle_pncp": "17695008000112-1-000180/2026",
-      "escopo_coleta": "Brasil",
-      "fase_pncp": "publicacao",
-      "documentos_prioritarios": [],
-      "aderencia_maxima": false,
-      "classe_aderencia": "A",
-      "classificacao_comercial": "EXECUÇÃO DIRETA ADERENTE AO PORTFÓLIO",
-      "oportunidade_rapida": false,
-      "parceria_necessaria": [],
-      "siglas_ambiguas": [],
-      "dias_restantes": 14,
-      "prazo_interno_decisao": "Decidir em até 48 horas",
-      "proxima_acao": "Abrir a publicação oficial e verificar se há prazo de proposta, futura licitação, contratação direta ou oportunidade institucional."
     }
   ],
   "fontes_monitoradas": [
