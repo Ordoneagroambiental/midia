@@ -1,7 +1,7 @@
 {
   "versao": "1.0",
-  "gerado_em": "2027-01-01T13:56:29.960000-03:00",
-  "ultima_coleta_concluida_em": "2027-01-01T13:56:29.960000-03:00",
+  "gerado_em": "2027-01-01T21:07:08.101744-03:00",
+  "ultima_coleta_concluida_em": "2027-01-01T21:07:08.101744-03:00",
   "status_coleta": "parcial",
   "abrangencia": "Brasil",
   "atualizacao_programada_horas": 2,
@@ -44,11 +44,13 @@
       "nome": "PNCP",
       "url": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
       "status": "parcial",
-      "paginas_consultadas": 21,
-      "registros_examinados": 874,
+      "paginas_consultadas": 22,
+      "registros_examinados": 924,
       "candidatos": 0,
       "falhas": [
-        "Modalidade 7, página 18: TimeoutError: The read operation timed out"
+        "Modalidade 5, página 6: limite de tempo",
+        "Modalidade 12, página 51: limite de tempo",
+        "Modalidade 8, página 1533: limite de tempo"
       ],
       "detalhes": [
         "Limite de tempo/páginas, falha ou paginação desconhecida: esta fonte NÃO foi consultada integralmente.",
@@ -188,6 +190,12 @@
           "modalidade": 4,
           "pagina": 121,
           "total_paginas": 123,
+          "registros": 50
+        },
+        {
+          "modalidade": 7,
+          "pagina": 18,
+          "total_paginas": 20,
           "registros": 50
         }
       ],
